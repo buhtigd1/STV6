@@ -15,14 +15,15 @@
 [HLS] SonyLiv (KAN)
 
 [INFO] Event: MotoGP
-[INFO] Date: 28/11/2026
-[INFO] Time: 16:00
-[INFO] Streams Found: 9
+[INFO] Date: 29/11/2026
+[INFO] Time: 17:00
+[INFO] Streams Found: 10
 [DRM] TNT SPORTS FHD
 [DRM] FANCODE FHD
 [DRM] SK SPORT MIX FHD
 [DRM] MotoGP FHD
 [DRM] SPOTV  FHD
+[DRM] FANCODE SD
 [HLS] MOTO Cricfy
 [HLS] Cricfy HD
 [HLS] MotoGP Qatar
@@ -98,8 +99,8 @@
 [HLS] CRFY Stream
 
 [INFO] Event: WBBL | Womens Big Bash League
-[INFO] Date: 28/11/2026
-[INFO] Time: 15:10
+[INFO] Date: 29/11/2026
+[INFO] Time: 08:00
 [INFO] Streams Found: 5
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
@@ -138,7 +139,7 @@
 [INFO] Date: 28/11/2026
 [INFO] Time: 17:00
 [INFO] Streams Found: 5
-[DRM] WILLOW ALT
+[DRM] WILLOW FHD
 [DRM] TNT SPORTS FHD
 [DRM] WILLOW ALT
 [DRM] ZEE ZEST (IND)
@@ -151,60 +152,12 @@
 [HLS] Link 1
 
 [INFO] Event: Indian Super League
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:00
+[INFO] Date: 29/11/2026
+[INFO] Time: 18:30
 [INFO] Streams Found: 3
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
 [HLS] Low
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga
-[INFO] Date: 28/11/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 28/11/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: 2. Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: 2. Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: 2. Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
 
 [INFO] Event: Men's Asia Cup Rising Stars 2026
 [INFO] Date: 29/11/2026
@@ -212,96 +165,12 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Saudi Pro League
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:20
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 28/11/2026
-[INFO] Time: 19:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Trendyol Süper Lig
-[INFO] Date: 28/11/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: Championship
 [INFO] Date: 29/11/2026
 [INFO] Time: 19:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Bundesliga
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: Ligue 1
 [INFO] Date: 29/11/2026
 [INFO] Time: 02:45
@@ -317,12 +186,6 @@
 [INFO] Event: Ligue 1
 [INFO] Date: 29/11/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
@@ -333,34 +196,22 @@
 [HLS] Link 1
 
 [INFO] Event: LaLiga
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: VriendenLoterij Eredivisie
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga
 [INFO] Date: 29/11/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 29/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] DAZN Multi Commentary
+[DRM] PREMIER SPORTS FHD
+[DRM] beIN ENGLISH FHD
+[HLS] ESPN DEPORTES HD
+[HLS] Low
 
 [INFO] Event: Premier League
 [INFO] Date: 29/11/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] FUBO SPORTS FHD
+[HLS] USA NETWORK HD
+[HLS] Low
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 29/11/2026
@@ -380,18 +231,6 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: LaLiga
 [INFO] Date: 29/11/2026
 [INFO] Time: 20:00
@@ -402,23 +241,11 @@
 [INFO] Date: 29/11/2026
 [INFO] Time: 00:30
 [INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 28/11/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] LaLiga Hypermotion
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 29/11/2026
 [INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
@@ -428,45 +255,21 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Trendyol Süper Lig
-[INFO] Date: 28/11/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Ligue 1
-[INFO] Date: 28/11/2026
-[INFO] Time: 23:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 28/11/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: Serie A
 [INFO] Date: 29/11/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] beIN ENGLISH FHD
+[DRM] PEACOCK ES FHD
+[DRM] DAZN ITALIA FHD
+[HLS] PARAMOUNT+ HD
+[HLS] Low
 
 [INFO] Event: Serie A
 [INFO] Date: 29/11/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Serie A
-[INFO] Date: 28/11/2026
-[INFO] Time: 21:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
@@ -476,11 +279,34 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
+[INFO] Event: Bundesliga
+[INFO] Date: 29/11/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 4
+[DRM] SKY BUNDESLIGA FHD
+[DRM] PEACOCK ES FHD
+[HLS] Cricfy HD
+[HLS] Low
+
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 29/11/2026
 [INFO] Time: 00:45
+[INFO] Streams Found: 2
+[DRM] SportDigital Fussball
+[HLS] Low
+
+[INFO] Event: 2. Bundesliga
+[INFO] Date: 29/11/2026
+[INFO] Time: 02:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=68
-[SUMMARY] Streams=144
+[INFO] Event: Saudi Pro League
+[INFO] Date: 29/11/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 2
+[DRM] DAZN SPORTS FHD
+[HLS] Low
+
+[SUMMARY] Events=36
+[SUMMARY] Streams=130
