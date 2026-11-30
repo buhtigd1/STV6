@@ -1,36 +1,11 @@
-[INFO] Event: Premier League
-[INFO] Date: 29/11/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 9
-[DRM] FUBO SPORTS FHD
-[DRM] FUBO SPORTS ALT
-[DRM] SKY TOP EVENT FHD
-[DRM] SKY SPORT PL FHD
-[HLS] USA NETWORK HD
-[HLS] Cricfy Live
-[HLS] CRFY Stream
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Serie A
-[INFO] Date: 30/11/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 8
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] FUBO SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] PEACOCK ES FHD
-[DRM] SPORT 1 CZ FHD
-[HLS] PARAMOUNT+ HD
-[HLS] Low
-
 [INFO] Event: ICC World Test Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 11
+[INFO] Streams Found: 13
 [DRM] WILLOW FHD
+[DRM] SonyLiv HINDI FHD
 [DRM] TNT SPORTS FHD
+[DRM] SonyLiv ENG FHD
 [DRM] WILLOW ALT
 [HLS] TAPMAD FHD
 [HLS] SonyLiv (ENG)
@@ -186,160 +161,9 @@
 [HLS] SonyLiv (BEN)
 [HLS] Low
 
-[INFO] Event: LaLiga
-[INFO] Date: 30/11/2026
-[INFO] Time: 00:30
-[INFO] Streams Found: 8
-[DRM] DAZN SPORTS FHD
-[DRM] PREMIER SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] FANCODE FHD
-[DRM] CazéTV BR FHD
-[DRM] FANCODE SD
-[HLS] ESPN DEPORTES HD
-[HLS] Low
-
-[INFO] Event: Campeonato Brasileiro Série A
-[INFO] Date: 30/11/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 1
-[DRM] Cricfy HD FHD
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 30/11/2026
-[INFO] Time: 03:30
-[INFO] Streams Found: 4
-[DRM] beIN SPORTS FHD
-[DRM] D SPORTS FHD
-[DRM] beIN Español FHD
-[DRM] SportDigital Fussball
-
-[INFO] Event: LaLiga
-[INFO] Date: 30/11/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] DAZN Multi Commentary
-[DRM] PREMIER SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] FANCODE FHD
-
-[INFO] Event: Campeonato Brasileiro Série A
-[INFO] Date: 30/11/2026
-[INFO] Time: 05:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Serie A
-[INFO] Date: 30/11/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 8
-[DRM] PARAMOUNT+ FHD
-[DRM] TNT SPORTS FHD
-[DRM] PEACOCK ES FHD
-[DRM] beIN ENGLISH FHD
-[DRM] SPORT 1 CZ FHD
-[DRM] FUBO SPORTS FHD
-[DRM] DAZN ITALIAN FHD
-[DRM] DAZN ENGLISH FHD
-
-[INFO] Event: Campeonato Brasileiro Série A
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 30/11/2026
-[INFO] Time: 00:30
-[INFO] Streams Found: 1
-[DRM] LaLiga Hypermotion
-
-[INFO] Event: Bundesliga
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:30
-[INFO] Streams Found: 6
-[DRM] DAZN SPORTS FHD
-[DRM] SporTV BR FHD
-[DRM] DAZN DE FHD
-[HLS] Cricfy HD
-[HLS] Cricfy Live
-[HLS] Low
-
-[INFO] Event: Bundesliga
-[INFO] Date: 29/11/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 3
-[DRM] DAZN SPORTS FHD
-[DRM] PEACOCK ES FHD
-[HLS] Low
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 30/11/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[DRM] Cricfy HD FHD
-
-[INFO] Event: Ligue 1
-[INFO] Date: 30/11/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 2
-[DRM] DAZN SPORTS FHD
-[DRM] beIN SPORTS FHD
-
-[INFO] Event: Ligue 1
-[INFO] Date: 29/11/2026
-[INFO] Time: 23:15
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] beIN SPORTS FHD
-[DRM] beIN Español FHD
-[HLS] Low
-
-[INFO] Event: Campeonato Brasileiro Série A
-[INFO] Date: 30/11/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 1
-[DRM] Cricfy HD FHD
-
-[INFO] Event: Campeonato Brasileiro Série A
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 03:30
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
 [INFO] Event: NBA
 [INFO] Date: 30/11/2026
 [INFO] Time: 08:30
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 05:00
 [INFO] Streams Found: 1
 [TOKEN_API] NBA (embed)
 
@@ -349,108 +173,107 @@
 [INFO] Streams Found: 1
 [TOKEN_API] NBA (embed)
 
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:05
-[INFO] Streams Found: 1
-[TOKEN_API] NFL (embed)
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 8
-[DRM] NFL GAMEPASS FHD
-[DRM] TSN SPORTS 1 FHD
-[DRM] TSN SPORTS 3 FHD
-[DRM] TSN SPORTS 4 FHD
-[HLS] Cricfy HD
-[HLS] Cricfy Live
-[TOKEN_API] NFL (embed)
-[HLS] Low
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 5
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy HD Plus
-[TOKEN_API] NFL (embed)
-[HLS] Cricfy Live
-[HLS] Low
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 5
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy HD Plus
-[HLS] Cricfy Live
-[TOKEN_API] NFL (embed)
-[HLS] Low
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 3
-[HLS] Cricfy HD NFL
-[HLS] Cricfy Live
-[TOKEN_API] NFL (embed)
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 5
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy HD Plus
-[HLS] Cricfy Live
-[TOKEN_API] NFL (embed)
-[HLS] Low
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:25
-[INFO] Streams Found: 1
-[TOKEN_API] NFL (embed)
-
 [INFO] Event: NFL
 [INFO] Date: 30/11/2026
 [INFO] Time: 08:20
 [INFO] Streams Found: 1
 [TOKEN_API] NFL (embed)
 
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 04:25
+[INFO] Event: Serie A
+[INFO] Date: 01/12/2026
+[INFO] Time: 00:30
 [INFO] Streams Found: 1
-[TOKEN_API] NFL (embed)
+[HLS] Link 1
 
-[INFO] Event: NFL
+[INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 5
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy HD
-[HLS] Cricfy Live
-[TOKEN_API] NFL (embed)
-[HLS] Low
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[SUMMARY] Events=51
-[SUMMARY] Streams=199
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 01/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga 2
+[INFO] Date: 01/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga
+[INFO] Date: 01/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 19:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 20:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 19:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Serie A
+[INFO] Date: 01/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 20:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 01/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trendyol Süper Lig
+[INFO] Date: 01/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 22:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 21:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 30/11/2026
+[INFO] Time: 22:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trendyol Süper Lig
+[INFO] Date: 30/11/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=33
+[SUMMARY] Streams=112
