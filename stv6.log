@@ -1,5 +1,5 @@
 [INFO] Event: ICC World Test Championship
-[INFO] Date: 30/11/2026
+[INFO] Date: 01/12/2026
 [INFO] Time: 05:00
 [INFO] Streams Found: 13
 [DRM] WILLOW FHD
@@ -155,29 +155,10 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 30/11/2026
 [INFO] Time: 21:00
-[INFO] Streams Found: 4
+[INFO] Streams Found: 3
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
-[HLS] SonyLiv (BEN)
 [HLS] Low
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 08:30
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 30/11/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
-[INFO] Event: NFL
-[INFO] Date: 30/11/2026
-[INFO] Time: 08:20
-[INFO] Streams Found: 1
-[TOKEN_API] NFL (embed)
 
 [INFO] Event: Serie A
 [INFO] Date: 01/12/2026
@@ -188,8 +169,10 @@
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] FOX SPORTS FHD
+[DRM] D SPORTS FHD
+[HLS] Low
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 01/12/2026
@@ -212,20 +195,24 @@
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] D SPORTS FHD
+[HLS] Cricfy Live
+[HLS] Low
 
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 20:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] Low
 
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] Low
 
 [INFO] Event: Serie A
 [INFO] Date: 01/12/2026
@@ -236,8 +223,11 @@
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
 [INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] FOX SPORTS FHD
+[DRM] SporTV BR FHD
+[HLS] Cricfy Live
+[HLS] Low
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 01/12/2026
@@ -261,7 +251,7 @@
 [INFO] Date: 30/11/2026
 [INFO] Time: 21:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] Low
 
 [INFO] Event: U17 World Championship
 [INFO] Date: 30/11/2026
@@ -275,5 +265,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=33
-[SUMMARY] Streams=112
+[SUMMARY] Events=30
+[SUMMARY] Streams=117
