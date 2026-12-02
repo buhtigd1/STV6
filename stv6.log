@@ -1,32 +1,22 @@
-[INFO] Event: ICC World Test Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 05:00
-[INFO] Streams Found: 11
-[DRM] WILLOW FHD
-[DRM] TNT SPORTS FHD
-[DRM] WILLOW ALT
-[HLS] TAPMAD FHD
-[HLS] SonyLiv (ENG)
-[HLS] TEN SPORTS HD
-[HLS] Tapmad - SD
-[HLS] SonyLiv (HIN)
-[HLS] SonyLiv (TEL)
-[HLS] SonyLiv (TAM)
-[HLS] SonyLiv (KAN)
+[INFO] Event: Coppa Italia
+[INFO] Date: 02/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 6
+[DRM] FUBO SPORTS FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] FUBO SPORTS ALT
+[DRM] CBS SPORTS FHD
+[DRM] D SPORTS FHD
+[HLS] Low
 
-[INFO] Event: MotoGP
-[INFO] Date: 01/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 10
-[DRM] TNT SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] SK SPORT MIX FHD
-[DRM] MotoGP FHD
-[DRM] SPOTV  FHD
-[DRM] FANCODE SD
-[HLS] MOTO Cricfy
-[HLS] Cricfy HD
-[HLS] MotoGP Qatar
+[INFO] Event: Premier League
+[INFO] Date: 02/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 5
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT PL FHD
+[HLS] SKY SPORTS EPL FHD
+[HLS] SETANTA SPORTS FHD
 [HLS] Low
 
 [INFO] Event: ONE Friday Fights
@@ -69,7 +59,7 @@
 [TOKEN_API] CricFy FHD (embed)
 
 [INFO] Event: Monday Night Raw
-[INFO] Date: 01/12/2026
+[INFO] Date: 08/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 5
 [HLS] CricFy HD
@@ -97,8 +87,8 @@
 [HLS] CRFY Stream
 
 [INFO] Event: WBBL | Womens Big Bash League
-[INFO] Date: 01/12/2026
-[INFO] Time: 07:00
+[INFO] Date: 03/12/2026
+[INFO] Time: 15:10
 [INFO] Streams Found: 5
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
@@ -106,20 +96,8 @@
 [DRM] WILLOW HD
 [HLS] Low
 
-[INFO] Event: ICC World Test Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 18:30
-[INFO] Streams Found: 7
-[DRM] WILLOW FHD
-[DRM] FANCODE FHD
-[DRM] WILLOW ALT
-[DRM] FANCODE SD
-[HLS] SK CRICKET FHD
-[HLS] T SPORTS HD
-[HLS] Low
-
 [INFO] Event: International League T20
-[INFO] Date: 01/12/2026
+[INFO] Date: 02/12/2026
 [INFO] Time: 21:30
 [INFO] Streams Found: 6
 [DRM] WILLOW FHD
@@ -143,167 +121,76 @@
 [HLS] SonyLiv (HIN)
 [HLS] Low
 
-[INFO] Event: NBA
-[INFO] Date: 01/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 1
-[TOKEN_API] NBA (embed)
-
 [INFO] Event: DFB Pokal
 [INFO] Date: 02/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] PREMIER SPORTS FHD
+[DRM] D SPORTS FHD
+[DRM] NOVA SPORT FHD
+[DRM] ARENA PREMIUM HD
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 01:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 01/12/2026
-[INFO] Time: 19:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 01/12/2026
-[INFO] Time: 17:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 01/12/2026
-[INFO] Time: 19:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] SHAHID SPORTS FHD
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: DFB Pokal
-[INFO] Date: 02/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 01/12/2026
-[INFO] Time: 17:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] SHAHID SPORTS FHD
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: DFB Pokal
 [INFO] Date: 02/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 01/12/2026
-[INFO] Time: 17:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] D SPORTS FHD
+[DRM] NOVA SPORT FHD
+[DRM] ARENA PREMIUM HD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] FHD
+[HLS] Low
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 02/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 01/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: DFB Pokal
-[INFO] Date: 02/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy HD
+[HLS] Low
 
 [INFO] Event: T20 International
 [INFO] Date: 02/12/2026
@@ -311,5 +198,71 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=41
-[SUMMARY] Streams=108
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 10:00
+[INFO] Streams Found: 2
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 2
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 11:00
+[INFO] Streams Found: 2
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 2
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 08:30
+[INFO] Streams Found: 3
+[DRM] FOX SPORTS FHD
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy HD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy HD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 02/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 3
+[DRM] BEIN SPORTS FHD
+[TOKEN_API] CricFy FHD (embed)
+[TOKEN_API] CricFy SD (embed)
+
+[INFO] Event: Coppa Italia
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=31
+[SUMMARY] Streams=111
