@@ -1,22 +1,29 @@
-[INFO] Event: Coppa Italia
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 6
-[DRM] FUBO SPORTS FHD
+[INFO] Event: LaLiga
+[INFO] Date: 03/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 8
+[DRM] DAZN SPORTS FHD
 [DRM] PREMIER SPORTS FHD
-[DRM] FUBO SPORTS ALT
-[DRM] CBS SPORTS FHD
+[DRM] beIN ENGLISH FHD
+[DRM] FANCODE FHD
 [DRM] D SPORTS FHD
-[HLS] Low
+[DRM] FANCODE SD
+[HLS] LOW QUALITY
+[HLS] beIN ARABIC HD
 
-[INFO] Event: Premier League
+[INFO] Event: MotoGP
 [INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 5
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[HLS] SKY SPORTS EPL FHD
-[HLS] SETANTA SPORTS FHD
+[INFO] Time: 20:30
+[INFO] Streams Found: 10
+[DRM] TNT SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] SK SPORT MIX FHD
+[DRM] MotoGP FHD
+[DRM] SPOTV  FHD
+[DRM] FANCODE SD
+[HLS] MOTO Cricfy
+[HLS] Cricfy HD
+[HLS] MotoGP Qatar
 [HLS] Low
 
 [INFO] Event: ONE Friday Fights
@@ -69,7 +76,7 @@
 [HLS] Low
 
 [INFO] Event: WWE NXT
-[INFO] Date: 02/12/2026
+[INFO] Date: 09/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 4
 [TOKEN_API] NXT FHD (embed)
@@ -121,148 +128,122 @@
 [HLS] SonyLiv (HIN)
 [HLS] Low
 
-[INFO] Event: DFB Pokal
-[INFO] Date: 02/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 6
-[DRM] PREMIER SPORTS FHD
-[DRM] D SPORTS FHD
-[DRM] NOVA SPORT FHD
-[DRM] ARENA PREMIUM HD
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 2
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] SHAHID SPORTS FHD
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] SHAHID SPORTS FHD
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: DFB Pokal
-[INFO] Date: 02/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 4
-[DRM] D SPORTS FHD
-[DRM] NOVA SPORT FHD
-[DRM] ARENA PREMIUM HD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[HLS] FHD
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 02/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 2
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: T20 International
-[INFO] Date: 02/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 2
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 2
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 11:00
-[INFO] Streams Found: 2
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 2
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 08:30
-[INFO] Streams Found: 3
-[DRM] FOX SPORTS FHD
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy HD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy HD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: NBA
-[INFO] Date: 02/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 3
-[DRM] BEIN SPORTS FHD
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy SD (embed)
-
 [INFO] Event: Coppa Italia
 [INFO] Date: 03/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=31
-[SUMMARY] Streams=111
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Scottish Premiership
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Scottish Premiership
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: DFB Pokal
+[INFO] Date: 03/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 6
+[DRM] DAZN SPORTS FHD
+[DRM] SKY SPORT DE FHD
+[DRM] SKY TOP EVENT FHD
+[DRM] D SPORTS FHD
+[DRM] NOVA SPORTS FHD
+[HLS] Low
+
+[INFO] Event: DFB Pokal
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Scottish Premiership
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: DFB Pokal
+[INFO] Date: 03/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 03/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: DFB Pokal
+[INFO] Date: 03/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 5
+[DRM] DAZN SPORTS FHD
+[DRM] SKY SPORT DE FHD
+[DRM] D SPORTS FHD
+[DRM] NOVA SPORTS FHD
+[HLS] Low
+
+[SUMMARY] Events=30
+[SUMMARY] Streams=97
