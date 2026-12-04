@@ -13,24 +13,12 @@
 [HLS] MotoGP Qatar
 [HLS] Low
 
-[INFO] Event: ONE Friday Fights
-[INFO] Date: 04/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 7
-[DRM] One Fight - AQ
-[DRM] WWE - AQ
-[DRM] WWE - AQ
-[HLS] Cricfy Live
-[TOKEN_API] Cricfy HD (embed)
-[HLS] Low
-[HLS] Low
-
 [INFO] Event: Formula 1
 [INFO] Date: 04/12/2026
 [INFO] Time: 16:30
 [INFO] Streams Found: 11
 [DRM] TSN SPORTS FHD
-[DRM] FANCODE - AQ
+[DRM] FANCODE   FHD
 [DRM] SporTV BR FHD
 [DRM] SK SPORT F1 FHD
 [DRM] FANCODE SD
@@ -42,7 +30,7 @@
 [HLS] Low
 
 [INFO] Event: WWE Friday Night SmackDown
-[INFO] Date: 04/12/2026
+[INFO] Date: 11/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 7
 [DRM] USA TV (US VPN)
@@ -118,116 +106,157 @@
 [HLS] SonyLiv (HIN)
 [HLS] Low
 
+[INFO] Event: U17 World Championship
+[INFO] Date: 04/12/2026
+[INFO] Time: 20:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 04/12/2026
+[INFO] Time: 21:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 04/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 04/12/2026
+[INFO] Time: 19:40
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 04/12/2026
+[INFO] Time: 22:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: U17 World Championship
+[INFO] Date: 04/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 04/12/2026
+[INFO] Time: 19:55
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 05/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trendyol Süper Lig
+[INFO] Date: 05/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Serie A
+[INFO] Date: 05/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: 2. Bundesliga
+[INFO] Date: 05/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: 2. Bundesliga
+[INFO] Date: 05/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Bundesliga
+[INFO] Date: 05/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga
+[INFO] Date: 05/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga 2
+[INFO] Date: 05/12/2026
+[INFO] Time: 20:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Ligue 1
+[INFO] Date: 05/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 05/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 05/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga
+[INFO] Date: 05/12/2026
+[INFO] Time: 20:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Test International, Women
+[INFO] Date: 09/12/2026
+[INFO] Time: 15:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trans-Tasman Trophy
+[INFO] Date: 09/12/2026
+[INFO] Time: 09:20
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Twenty20 International Women
+[INFO] Date: 09/12/2026
+[INFO] Time: 05:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
 [INFO] Event: NBA
-[INFO] Date: 04/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 4
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy FHD+ (embed)
-[TOKEN_API] CricFy HD (embed)
-[TOKEN_API] CricFy SD (embed)
+[INFO] Date: 05/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 1
+[HLS] Link 1
 
 [INFO] Event: NBA
+[INFO] Date: 05/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: ONE Fighting Championship
 [INFO] Date: 04/12/2026
-[INFO] Time: 10:00
+[INFO] Time: 19:30
 [INFO] Streams Found: 3
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy FHD+ (embed)
-[TOKEN_API] CricFy HD (embed)
+[DRM] Friday Fight  FHD
+[DRM] Server 2  FHD
+[HLS] Server 3
 
-[INFO] Event: NBA
-[INFO] Date: 04/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 4
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy FHD+ (embed)
-[TOKEN_API] CricFy HD (embed)
-[TOKEN_API] CricFy SD (embed)
-
-[INFO] Event: Coppa Italia
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 6
-[DRM] PREMIER SPORTS FHD
-[DRM] D SPORTS FHD
-[DRM] CBS SPORTS FHD
-[DRM] CazéTV BR FHD
-[DRM] NOVA SPORTS FHD
-[DRM] ITALIA1 SPORTS FHD
-
-[INFO] Event: Premier League
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[HLS] SKY SPORTS EPL
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 8
-[DRM] SHAHID AR  FHD
-[TOKEN_API] Cricfy Live (embed)
-[HLS] CRFY Stream
-[HLS] Low
-[TOKEN_API] CRFY Stream 1 (embed)
-[TOKEN_API] CRFY Stream 2 (embed)
-[TOKEN_API] CRFY Stream 3 (embed)
-[TOKEN_API] CRFY Stream 4 (embed)
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[HLS] Cricfy HD
-[HLS] Cricfy HD+
-[TOKEN_API] Cricfy Live (embed)
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[HLS] Cricfy HD
-[HLS] Cricfy Live
-[TOKEN_API] CRFY Stream (embed)
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[HLS] Cricfy HD
-[HLS] Low
-[HLS] Cricfy Live
-[TOKEN_API] Cricfy Live plus (embed)
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 5
-[DRM] SHAHID AR FHD
-[HLS] Cricfy HD
-[TOKEN_API] Cricfy HD 2 (embed)
-[TOKEN_API] Cricfy HD 3 (embed)
-[HLS] Low
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 04/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[HLS] Cricfy HD
-[HLS] Low
-
-[INFO] Event: NFL
-[INFO] Date: 04/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 6
-[DRM] TSN SPORTS 1 FHD
-[DRM] TSN SPORTS 3 FHD
-[DRM] SKY TOP EVENT FHD
-[DRM] CazéTV BR FHD
-[TOKEN_API] CricFy FHD (embed)
-[TOKEN_API] CricFy HD (embed)
-
-[SUMMARY] Events=23
-[SUMMARY] Streams=116
+[SUMMARY] Events=35
+[SUMMARY] Streams=85
