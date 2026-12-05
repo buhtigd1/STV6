@@ -1,21 +1,6 @@
-[INFO] Event: MotoGP
-[INFO] Date: 04/12/2026
-[INFO] Time: 14:30
-[INFO] Streams Found: 10
-[DRM] TNT SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] SK SPORT MIX FHD
-[DRM] MotoGP FHD
-[DRM] SPOTV  FHD
-[DRM] FANCODE SD
-[HLS] MOTO Cricfy
-[HLS] Cricfy HD
-[HLS] MotoGP Qatar
-[HLS] Low
-
 [INFO] Event: Formula 1
-[INFO] Date: 04/12/2026
-[INFO] Time: 16:30
+[INFO] Date: 05/12/2026
+[INFO] Time: 17:30
 [INFO] Streams Found: 11
 [DRM] TSN SPORTS FHD
 [DRM] FANCODE   FHD
@@ -80,12 +65,11 @@
 [HLS] Low
 
 [INFO] Event: International League T20
-[INFO] Date: 04/12/2026
+[INFO] Date: 05/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 8
+[INFO] Streams Found: 7
 [DRM] WILLOW FHD
 [DRM] TNT SPORTS FHD
-[DRM] FANCODE FHD
 [DRM] WILLOW ALT
 [HLS] TEN SPORTS HD
 [DRM] ZEE ZEST (IND)
@@ -99,96 +83,95 @@
 [HLS] Link 1
 
 [INFO] Event: Indian Super League
-[INFO] Date: 04/12/2026
+[INFO] Date: 05/12/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 3
+[INFO] Streams Found: 5
+[DRM] SonyLiv FHD
+[DRM] SonyLiv ALT
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
 [HLS] Low
 
-[INFO] Event: U17 World Championship
-[INFO] Date: 04/12/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 04/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 04/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 04/12/2026
-[INFO] Time: 19:40
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: Saudi Pro League
 [INFO] Date: 04/12/2026
 [INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 04/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 04/12/2026
-[INFO] Time: 19:55
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] FOX DEPORTES FHD
+[DRM] SporTV BR FHD
+[HLS] Low
 
 [INFO] Event: Saudi Pro League
 [INFO] Date: 05/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] DAZN SPORTS FHD
+[DRM] FOX DEPORTES FHD
+[DRM] SportDigital FussBall
+[DRM] FOX SOCCER  FHD
+[HLS] Low
+[DRM] SporTV BR FHD
+[HLS] Cricfy HD
 
 [INFO] Event: Trendyol Süper Lig
 [INFO] Date: 05/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] beIN SPORTS FHD
+[DRM] beIN Español FHD
+[HLS] Arabic
+[HLS] Low
 
 [INFO] Event: Serie A
 [INFO] Date: 05/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] beIN ENGLISH FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SPORT 1 CZ FHD
+[HLS] Cricfy HD+
+[HLS] Low
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 05/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] beIN ENGLISH FHD
+[DRM] SKY BUNDESLIGA FHD
+[DRM] NOVA SPORTS FHD
+[HLS] Low
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 05/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] SK BUNDESLIGA FHD
+[HLS] Low
 
 [INFO] Event: Bundesliga
 [INFO] Date: 05/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] beIN ENGLISH FHD
+[DRM] SporTV BR FHD
+[DRM] PEACOCK ES FHD
+[DRM] SporTV BR FHD
+[DRM] SKY BUNDESALIGA FHD
+[DRM] ARENA PREMIUM HD
+[HLS] Cricfy HD+
+[HLS] Low
 
 [INFO] Event: LaLiga
 [INFO] Date: 05/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] DAZN SPORTS FHD
+[DRM] FANCODE FHD
+[HLS] Low
+[DRM] CAZE TV FHD
+[HLS] FOX DEPORTES HD
+[HLS] Low
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 05/12/2026
@@ -199,20 +182,34 @@
 [INFO] Event: Ligue 1
 [INFO] Date: 05/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] DAZN SPORTS FHD
+[DRM] beIN SPORTS FHD
+[DRM] beIN ENGLISH FHD
+[DRM] beIN ESPNAOL USA
+[DRM] CazeTV BR FHD
+[DRM] beIN SPORTS 3 FHD
+[DRM] CazeTV BR FHD
+[HLS] Cricfy HD+
+[HLS] Low
 
 [INFO] Event: Championship
 [INFO] Date: 05/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] beIN ENGLISH FHD
+[DRM] SK SPORT PL FHD
+[HLS] SK SPORTS EPL
+[HLS] Cricfy HD+
+[HLS] Low
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 05/12/2026
 [INFO] Time: 03:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] SportDigital Fussball
+[DRM] 03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga
 [INFO] Date: 05/12/2026
@@ -240,23 +237,35 @@
 
 [INFO] Event: NBA
 [INFO] Date: 05/12/2026
-[INFO] Time: 09:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 05/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: ONE Fighting Championship
-[INFO] Date: 04/12/2026
+[INFO] Date: 11/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 3
 [DRM] Friday Fight  FHD
 [DRM] Server 2  FHD
 [HLS] Server 3
 
-[SUMMARY] Events=35
-[SUMMARY] Streams=85
+[INFO] Event: NBA
+[INFO] Date: 05/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: One Day International
+[INFO] Date: 07/12/2026
+[INFO] Time: 18:30
+[INFO] Streams Found: 7
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[DRM] FANCODE FHD
+[HLS] SKY CRICKET FHD
+[DRM] EUROSPORT FHD
+[HLS] A SPORTS HD
+[HLS] Low
+
+[SUMMARY] Events=29
+[SUMMARY] Streams=124
