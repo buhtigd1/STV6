@@ -1,20 +1,6 @@
-[INFO] Event: Premier League
-[INFO] Date: 05/12/2026
-[INFO] Time: 23:35
-[INFO] Streams Found: 9
-[DRM] PEACOCK ENG FHD
-[DRM] FUBO SPORTS FHD
-[HLS] PEACOCK TV HD
-[HLS] Cricfy Live
-[HLS] beIN ARABIC HD
-[HLS] beIN ARABIC SD
-[HLS] HD QUALITY
-[HLS] HD QUALITY (CN)
-[HLS] LOW QUALITY
-
 [INFO] Event: Formula 1 - ABU DHABI GRAND PRIX
-[INFO] Date: 05/12/2026
-[INFO] Time: 21:00
+[INFO] Date: 06/12/2026
+[INFO] Time: 20:00
 [INFO] Streams Found: 13
 [DRM] TSN SPORTS FHD
 [DRM] FANCODE FHD
@@ -71,8 +57,8 @@
 [HLS] CRFY Stream
 
 [INFO] Event: International League T20
-[INFO] Date: 05/12/2026
-[INFO] Time: 21:30
+[INFO] Date: 06/12/2026
+[INFO] Time: 17:00
 [INFO] Streams Found: 7
 [DRM] WILLOW FHD
 [DRM] FANCODE FHD
@@ -137,8 +123,10 @@
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
+[INFO] Streams Found: 3
 [DRM] SKY TOP EVENT
+[HLS] LOW QUALITY
+[DRM] SK BUNDESLIGA FHD
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 06/12/2026
@@ -171,8 +159,15 @@
 [INFO] Event: Premier League
 [INFO] Date: 06/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[DRM] SKY SPORTS EPL
+[INFO] Streams Found: 8
+[DRM] PEACOCK ENG FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT PL FHD
+[HLS] SKY SPORTS EPL
+[HLS] Cricfy TV+ HD
+[HLS] HD QUALITY
+[HLS] Cricfy LIVE
+[HLS] LOW QUALITY
 
 [INFO] Event: Premier League
 [INFO] Date: 06/12/2026
@@ -188,15 +183,18 @@
 [INFO] Event: Ligue 1
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 2
+[INFO] Streams Found: 5
+[DRM] DAZN SPORTS FHD
 [DRM] beIN SPORTS FHD
-[DRM] beIN ESPNAOL FHD
+[DRM] beIN Espanol FHD
+[DRM] CAZE TV FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 06/12/2026
 [INFO] Time: 03:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] Cricfy TV+ HD
 
 [INFO] Event: LaLiga
 [INFO] Date: 06/12/2026
@@ -211,30 +209,30 @@
 [INFO] Event: LaLiga
 [INFO] Date: 06/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 2
+[INFO] Streams Found: 9
+[DRM] DAZN Multi Commentary
 [DRM] beIN ENGLISH FHD
-[DRM] CAZE TV FHD
-
-[INFO] Event: Serie A
-[INFO] Date: 06/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 8
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] FUBO SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] PEACOCK ES FHD
-[DRM] SPORT 1 CZ FHD
-[HLS] Cricfy TV+ HD
+[DRM] FANCODE FHD
+[DRM] CazeTV BR FHD
+[HLS] ESPN DEPORTES HD
+[HLS] TAPMAD FHD
+[HLS] HD QUALITY
+[HLS] Cricfy LIVE
 [HLS] LOW QUALITY
 
 [INFO] Event: Serie A
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 3
+[INFO] Streams Found: 9
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
 [DRM] TNT SPORTS FHD
 [DRM] beIN ENGLISH FHD
+[DRM] PEACOCK ES FHD
 [DRM] SPORT 1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 06/12/2026
@@ -245,14 +243,20 @@
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
+[INFO] Streams Found: 4
 [DRM] SportDigital Fussball
+[DRM] NOVA SPORTS FHD
+[TOKEN_API] Cricfy LIVE [FHD] (embed)
+[HLS] Low
 
 [INFO] Event: Ligue 1
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] beIN SPORTS FHD
+[DRM] beIN XTRA FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Serie A
 [INFO] Date: 06/12/2026
@@ -263,14 +267,16 @@
 [INFO] Event: Ligue 1
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] DAZN SPORTS FHD
+[DRM] beIN SPORTS FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 06/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga
 [INFO] Date: 06/12/2026
@@ -281,15 +287,9 @@
 [INFO] Event: Ligue 1
 [INFO] Date: 06/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] beIN SPORTS XTRA
-
-[INFO] Event: Ligue 1
-[INFO] Date: 05/12/2026
-[INFO] Time: 23:15
 [INFO] Streams Found: 3
 [DRM] DAZN SPORTS FHD
-[DRM] beIN SPORTS FHD
+[HLS] beIN SPORTS XTRA
 [HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
@@ -307,19 +307,15 @@
 [INFO] Event: NBA
 [INFO] Date: 06/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 4
-[HLS] PRIME VIDEO HD
-[HLS] NBA PASS HD
-[HLS] Cricfy Live
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 06/12/2026
 [INFO] Time: 10:00
-[INFO] Streams Found: 3
-[HLS] PRIME VIDEO HD
-[HLS] Cricfy Live
+[INFO] Streams Found: 1
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
-[SUMMARY] Events=39
-[SUMMARY] Streams=128
+[SUMMARY] Events=36
+[SUMMARY] Streams=139
