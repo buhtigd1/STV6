@@ -102,9 +102,29 @@
 [DRM] Server 2  FHD
 [HLS] Server 3
 
+[INFO] Event: Serie A
+[INFO] Date: 07/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 9
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] TNT SPORTS FHD
+[DRM] PEACOCK ES FHD
+[DRM] beIN ENGLISH FHD
+[DRM] SPORT 1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 07/12/2026
+[INFO] Time: 03:30
+[INFO] Streams Found: 1
+[HLS] LOW QUALITY
+
 [INFO] Event: Ligue 1
-[INFO] Date: 06/12/2026
-[INFO] Time: 21:00
+[INFO] Date: 07/12/2026
+[INFO] Time: 02:45
 [INFO] Streams Found: 5
 [DRM] DAZN SPORTS FHD
 [DRM] LIGUE1+ FHD
@@ -112,65 +132,6 @@
 [DRM] beIN Espanol FHD
 [HLS] LOW QUALITY
 
-[INFO] Event: Premier League
-[INFO] Date: 06/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 8
-[DRM] PEACOCK ENG FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL - FHD
-[HLS] SKY SPORTS PL ENG
-[DRM] SKY SPORTS MIX
-[HLS] HD QUALITY
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
-[INFO] Event: Serie A
-[INFO] Date: 07/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 3
-[DRM] TNT SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] SPORT 1 CZ
-
-[INFO] Event: Premier League
-[INFO] Date: 06/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 7
-[DRM] PEACOCK ENG FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[HLS] PEACOCK HD
-[HLS] Cricfy TV+ HD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 07/12/2026
-[INFO] Time: 03:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Bundesliga
-[INFO] Date: 06/12/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 6
-[DRM] DAZN SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] PEACOCK ES FHD
-[DRM] DAZN DE FHD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Ligue 1
-[INFO] Date: 07/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 4
-[DRM] LIGUE1+ FHD
-[DRM] beIN SPORTS 1 USA
-[DRM] beIN ESPNAOL USA
-[DRM] beIN SPORTS 3 USA
-
 [INFO] Event: LaLiga 2
 [INFO] Date: 07/12/2026
 [INFO] Time: 03:00
@@ -178,129 +139,29 @@
 [DRM] Laliga Hypermotion ES
 
 [INFO] Event: LaLiga
-[INFO] Date: 06/12/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 15
+[INFO] Date: 07/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 8
 [DRM] DAZN Multi Commentary
-[DRM] TSN SPORTS FHD
 [DRM] PREMIER SPORTS FHD
 [DRM] beIN ENGLISH FHD
 [DRM] FANCODE FHD
-[DRM] D SPORTS FHD
-[DRM] CazeTV BR FHD
 [DRM] ESPN DEPORTES FHD
 [HLS] ESPN DEPORTES HD
-[HLS] BeIN Arabic HD
-[HLS] BeIN Arabic SD
-[HLS] TAPMAD - FHD
-[HLS] Cricfy TV+ HD
 [HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 07/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 06/12/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 2
-[HLS] HD QUALITY
-[HLS] Cricfy TV+ HD
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 06/12/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 1
-[DRM] Laliga Hypermotion ES
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 06/12/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 2
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Serie A
-[INFO] Date: 06/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 7
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] FUBO SPORTS FHD
-[DRM] PEACOCK ES FHD
-[DRM] DAZN ITALIA FHD
-[DRM] SPORT 1 CZ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: Ligue 1
-[INFO] Date: 06/12/2026
-[INFO] Time: 23:15
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] LIGUE1+ FHD
-[DRM] beIN SPORTS FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: Bundesliga
-[INFO] Date: 06/12/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 3
-[DRM] DAZN SPORTS FHD
-[DRM] DAZN DE FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: LaLiga
-[INFO] Date: 07/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] PREMIER SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[DRM] CAZE TV FHD
-
-[INFO] Event: Serie A
-[INFO] Date: 07/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 2
-[DRM] beIN ENGLISH FHD
-[DRM] SPORT 1 CZ
-
-[INFO] Event: VriendenLoterij Eredivisie
-[INFO] Date: 06/12/2026
-[INFO] Time: 22:45
-[INFO] Streams Found: 1
-[HLS] LOW QUALITY
-
-[INFO] Event: Premier League
-[INFO] Date: 06/12/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 7
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[HLS] SKY SPORTS EPL
-[HLS] USA NETWORK HD
-[HLS] HD QUALITY
-[HLS] Cricfy LIVE
-[HLS] LOW QUALITY
-
-[INFO] Event: Trendyol Süper Lig
-[INFO] Date: 06/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 3
-[DRM] beIN SPORTS FHD
-[DRM] beIN SPORTS FHD
 [HLS] LOW QUALITY
 
 [INFO] Event: LaLiga
 [INFO] Date: 07/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 4
+[INFO] Streams Found: 7
+[DRM] DAZN SPORTS FHD
 [DRM] PREMIER SPORTS FHD
 [DRM] beIN ENGLISH FHD
+[DRM] ESPN DEPORTES FHD
 [DRM] D SPORTS FHD
-[DRM] CAZE TV FHD
+[HLS] ESPN DEPORTES HD
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 07/12/2026
@@ -312,62 +173,52 @@
 [INFO] Date: 07/12/2026
 [INFO] Time: 00:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Cricfy TV+ HD
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
 [INFO] Time: 09:00
-[INFO] Streams Found: 3
-[HLS] Cricfy Live
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 6
-[HLS] PRIME VIDEO HD
-[HLS] NBA PASS FHD
-[HLS] Cricfy Live
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] NBA PASS HD
-[HLS] Cricfy Live
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 2
-[HLS] Cricfy Live
+[INFO] Streams Found: 1
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 07/12/2026
-[INFO] Time: 06:00
 [INFO] Streams Found: 2
 [HLS] SERVER 1 HD
 [TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: NBA
 [INFO] Date: 07/12/2026
-[INFO] Time: 03:30
+[INFO] Time: 06:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[TOKEN_API] NBA LIVE [FHD] (embed)
+
+[INFO] Event: NBA
+[INFO] Date: 07/12/2026
+[INFO] Time: 03:30
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[TOKEN_API] NBA LIVE [FHD] (embed)
 
 [INFO] Event: One Day International
 [INFO] Date: 07/12/2026
@@ -382,5 +233,140 @@
 [HLS] LOW QUALITY
 [HLS] A SPORTS HD
 
-[SUMMARY] Events=43
-[SUMMARY] Streams=169
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 7
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 04:25
+[INFO] Streams Found: 4
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 7
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 08:20
+[INFO] Streams Found: 6
+[DRM] TSN SPORTS FHD
+[DRM] NBC SPORTS FHD
+[DRM] TSN4 SPORTS FHD
+[DRM] SKY TOP EVENT
+[DRM] SporTV BR FHD
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 04:25
+[INFO] Streams Found: 5
+[DRM] TSN SPORTS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 7
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 7
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 8
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[DRM] TSN SPORTS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 8
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SKY SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 04:05
+[INFO] Streams Found: 5
+[HLS] SKY SPORTS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[TOKEN_API] NBA LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 7
+[DRM] FOX NFL (Multi-Audio)
+[DRM] NFL GAMEPASS FHD
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[INFO] Event: NFL
+[INFO] Date: 07/12/2026
+[INFO] Time: 04:05
+[INFO] Streams Found: 4
+[HLS] NFL LIVE HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[SUMMARY] Events=39
+[SUMMARY] Streams=175
