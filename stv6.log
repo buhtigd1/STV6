@@ -57,17 +57,17 @@
 [HLS] CRFY Stream
 
 [INFO] Event: International League T20
-[INFO] Date: 07/12/2026
+[INFO] Date: 08/12/2026
 [INFO] Time: 21:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
+[DRM] TNT SPORTS FHD
 [DRM] FANCODE FHD
 [DRM] WILLOW ALT
 [HLS] UNITE8 HIN HD
 [HLS] TEN SPORTS HD
 [DRM] ZEE ZEST (IND)
 [DRM] UNITE8 SPORTS (IND)
-[DRM] WILLOW FHD
 
 [INFO] Event: Indian Super League
 [INFO] Date: 09/12/2026
@@ -85,8 +85,20 @@
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 09/12/2026
 [INFO] Time: 09:20
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 13
+[DRM] WILLOW - FHD
+[DRM] WILLOW - AdFree
+[DRM] TNT SPORTS FHD
+[HLS] AUSTRALIA TV - FHD
+[DRM] FANCODE FHD
+[DRM] EUROSPORT FHD
+[DRM] WILLOW - ALT
+[HLS] TAPMAD FHD
+[HLS] TEN SPORTS HD
+[DRM] FANCODE SD
+[HLS] TAPMAD HD
+[HLS] LOW QUALITY
+[HLS] FANCODE [IND]
 
 [INFO] Event: Twenty20 International Women
 [INFO] Date: 09/12/2026
@@ -117,84 +129,39 @@
 [HLS] T SPORTS SD
 [HLS] LOW QUALITY
 
-[INFO] Event: U17 World Championship
-[INFO] Date: 07/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[DRM] TSN SPORTS FHD
-[DRM] FOX SOCCER+ HD
-
 [INFO] Event: AFC Champions League Elite
 [INFO] Date: 08/12/2026
 [INFO] Time: 01:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 07/12/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 6
-[DRM] TSN SPORTS FHD
-[DRM] D SPORTS FHD
-[DRM] FOX SOCCER+ HD
-[HLS] Cricfy Live
+[INFO] Streams Found: 4
+[HLS] TAPMAD FHD
 [HLS] HD QUALITY
 [HLS] LOW QUALITY
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 07/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 07/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] beIN ARABIC HD
 
 [INFO] Event: AFC Champions League Elite
 [INFO] Date: 08/12/2026
 [INFO] Time: 01:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 08/12/2026
-[INFO] Time: 01:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 07/12/2026
-[INFO] Time: 20:45
-[INFO] Streams Found: 2
+[INFO] Streams Found: 5
+[HLS] Sportsdigital+ HD
+[HLS] TAPMAD FHD
 [HLS] HD QUALITY
 [HLS] LOW QUALITY
+[HLS] Bein ARABIC HD
 
-[INFO] Event: U17 World Championship
-[INFO] Date: 07/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 2
-[DRM] TSN SPORTS FHD
-[DRM] FOX SPORTS FHD
-
-[INFO] Event: U17 World Championship
-[INFO] Date: 07/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 6
-[DRM] TSN SPORTS FHD
-[DRM] FOX SPORTS FHD
-[DRM] SporTV BR FHD
-[DRM] D SPORTS FHD
-[DRM] CAZE TV FHD
+[INFO] Event: AFC Champions League Elite
+[INFO] Date: 08/12/2026
+[INFO] Time: 01:15
+[INFO] Streams Found: 3
+[HLS] TAPMAD FHD
+[HLS] HD QUALITY
 [HLS] LOW QUALITY
 
 [INFO] Event: Trendyol Süper Lig
 [INFO] Date: 08/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 08/12/2026
@@ -205,47 +172,62 @@
 [INFO] Event: Serie A
 [INFO] Date: 08/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 3
+[INFO] Streams Found: 10
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK ES FHD
+[DRM] DAZN ITALIA FHD
 [DRM] beIN ENGLISH FHD
-[DRM] CBS NETWORK
+[DRM] CBS SPORTS FHD
 [DRM] SPORT 1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: Serie A
 [INFO] Date: 08/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 4
-[DRM] beIN ENGLISH FHD
+[INFO] Streams Found: 10
+[DRM] PARAMOUNT+ FHD
 [DRM] FUBO SPORTS FHD
+[DRM] DAZN SPORTS (EN/IT)
+[DRM] PEACOCK ES FHD
+[DRM] DAZN Italian FHD
+[DRM] beIN ENGLISH FHD
 [DRM] CBS SPORTS FHD
 [DRM] SPORT 1 CZ FHD
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 07/12/2026
-[INFO] Time: 22:15
-[INFO] Streams Found: 1
-[DRM] Laliga Hypermotion ES
+[HLS] PARAMOUNT+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga
 [INFO] Date: 08/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 4
+[INFO] Streams Found: 11
+[DRM] DAZN (Multi-Audio)
 [DRM] PREMIER SPORTS FHD
 [DRM] beIN ENGLISH FHD
+[DRM] FANCODE FHD
 [DRM] D SPORTS FHD
-[DRM] CAZE TV FHD
+[DRM] CazeTV BR FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] TAPMAD FHD
+[HLS] ESPN DEPORTES HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 08/12/2026
 [INFO] Time: 03:15
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] Cricfy Live
 
 [INFO] Event: Scottish Premiership
 [INFO] Date: 08/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 2
+[INFO] Streams Found: 3
 [DRM] beIN ENGLISH FHD
 [DRM] SportDigital Fussball
+[HLS] LOW QUALITY
 
-[SUMMARY] Events=30
-[SUMMARY] Streams=99
+[SUMMARY] Events=22
+[SUMMARY] Streams=121
