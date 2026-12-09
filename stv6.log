@@ -59,33 +59,36 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 09/12/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 2
+[INFO] Streams Found: 5
 [DRM] SonyLiv (Multi Audio)
 [DRM] SonyLiv - ALT
+[HLS] SonyLiv (ENG)
+[HLS] SonyLiv (HIN)
+[HLS] LOW QUALITY
 
 [INFO] Event: Test International, Women
 [INFO] Date: 09/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] WILLOW FHD
+[HLS] SKY CRICKET FHD
+[DRM] WILLOW ALT
+[HLS] A SPORTS HD
+[HLS] HOTSTAR (IND)
 
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 09/12/2026
 [INFO] Time: 09:20
-[INFO] Streams Found: 13
-[DRM] WILLOW - FHD
-[DRM] WILLOW - AdFree
+[INFO] Streams Found: 9
+[DRM] WILLOW FHD
 [DRM] TNT SPORTS FHD
-[HLS] AUSTRALIA TV - FHD
 [DRM] FANCODE FHD
+[DRM] WILLOW ALT
 [DRM] EUROSPORT FHD
-[DRM] WILLOW - ALT
-[HLS] TAPMAD FHD
 [HLS] TEN SPORTS HD
-[DRM] FANCODE SD
-[HLS] TAPMAD HD
+[HLS] TAPMAD FHD
+[DRM] WILLOW HD
 [HLS] LOW QUALITY
-[HLS] FANCODE [IND]
 
 [INFO] Event: Twenty20 International Women
 [INFO] Date: 09/12/2026
@@ -104,19 +107,142 @@
 [HLS] Server 3
 
 [INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
 [INFO] Date: 09/12/2026
+[INFO] Time: 20:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
+[INFO] Date: 09/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
+[INFO] Date: 09/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
+[INFO] Date: 09/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
+[INFO] Date: 09/12/2026
+[INFO] Time: 20:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Two
+[INFO] Date: 09/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
 [INFO] Time: 00:45
-[INFO] Streams Found: 10
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] SonyLiv - FHD
-[DRM] TNT SPORTS FHD
-[DRM] VIX Espanol FHD
-[DRM] DAZN DE FHD
-[HLS] CBS SPORTS HD
-[HLS] SonyLiv (Asia)
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Champions League
+[INFO] Date: 10/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
 
 [INFO] Event: UEFA Champions League
 [INFO] Date: 10/12/2026
@@ -124,53 +250,63 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: FIFA Intercontinental Cup
+[INFO] Date: 10/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 5
+[DRM] beIN ENGLISH FHD
+[DRM] beIN SPORTS FHD
+[DRM] SporTV BR FHD
+[DRM] beIN ESPNAOL FHD
+[DRM] beIN SPORTS3 FHD
+
+[INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: LaLiga
+[INFO] Date: 10/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: Championship
 [INFO] Date: 10/12/2026
-[INFO] Time: 00:45
+[INFO] Time: 02:45
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: Championship
 [INFO] Date: 10/12/2026
-[INFO] Time: 03:00
+[INFO] Time: 02:45
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
+[INFO] Event: Championship
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] beIN ENGLISH FHD
 
-[INFO] Event: UEFA Champions League
+[INFO] Event: Championship
 [INFO] Date: 10/12/2026
-[INFO] Time: 03:00
+[INFO] Time: 02:45
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=20
-[SUMMARY] Streams=74
+[SUMMARY] Events=43
+[SUMMARY] Streams=95
