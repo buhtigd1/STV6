@@ -39,7 +39,7 @@
 [HLS] Low
 
 [INFO] Event: WWE NXT
-[INFO] Date: 09/12/2026
+[INFO] Date: 16/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 4
 [TOKEN_API] NXT FHD (embed)
@@ -57,46 +57,15 @@
 [HLS] CRFY Stream
 
 [INFO] Event: Indian Super League
-[INFO] Date: 09/12/2026
+[INFO] Date: 10/12/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 5
+[INFO] Streams Found: 6
 [DRM] SonyLiv (Multi Audio)
 [DRM] SonyLiv - ALT
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
+[HLS] SonyLiv (BEN)
 [HLS] LOW QUALITY
-
-[INFO] Event: Test International, Women
-[INFO] Date: 09/12/2026
-[INFO] Time: 15:00
-[INFO] Streams Found: 5
-[DRM] WILLOW FHD
-[HLS] SKY CRICKET FHD
-[DRM] WILLOW ALT
-[HLS] A SPORTS HD
-[HLS] HOTSTAR (IND)
-
-[INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 09/12/2026
-[INFO] Time: 09:20
-[INFO] Streams Found: 9
-[DRM] WILLOW FHD
-[DRM] TNT SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] WILLOW ALT
-[DRM] EUROSPORT FHD
-[HLS] TEN SPORTS HD
-[HLS] TAPMAD FHD
-[DRM] WILLOW HD
-[HLS] LOW QUALITY
-
-[INFO] Event: Twenty20 International Women
-[INFO] Date: 09/12/2026
-[INFO] Time: 05:30
-[INFO] Streams Found: 3
-[DRM] TNT SPORTS FHD
-[DRM] WILLOW FHD
-[HLS] SKY CRICKET FHD
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 11/12/2026
@@ -162,39 +131,31 @@
 
 [INFO] Event: AFC Champions League Two
 [INFO] Date: 09/12/2026
-[INFO] Time: 20:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 23:00
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: AFC Champions League Two
 [INFO] Date: 09/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: AFC Champions League Two
 [INFO] Date: 09/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: AFC Champions League Two
 [INFO] Date: 09/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 20:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Champions League
 [INFO] Date: 10/12/2026
@@ -253,60 +214,70 @@
 [INFO] Event: FIFA Intercontinental Cup
 [INFO] Date: 10/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 5
+[INFO] Streams Found: 6
 [DRM] beIN ENGLISH FHD
 [DRM] beIN SPORTS FHD
 [DRM] SporTV BR FHD
 [DRM] beIN ESPNAOL FHD
 [DRM] beIN SPORTS3 FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga
 [INFO] Date: 10/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] FANCODE FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] LOW QUALITY
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] LOW QUALITY
 
 [INFO] Event: Championship
 [INFO] Date: 10/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Championship
 [INFO] Date: 10/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Championship
 [INFO] Date: 10/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
 [DRM] beIN ENGLISH FHD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Championship
 [INFO] Date: 10/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
-[SUMMARY] Events=43
-[SUMMARY] Streams=95
+[SUMMARY] Events=38
+[SUMMARY] Streams=91
