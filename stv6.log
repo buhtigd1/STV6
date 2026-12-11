@@ -48,7 +48,7 @@
 [HLS] Low
 
 [INFO] Event: AEW Dynamite
-[INFO] Date: 10/12/2026
+[INFO] Date: 17/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 4
 [HLS] HD Server
@@ -64,7 +64,7 @@
 [DRM] SonyLiv - ALT
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
-[HLS] SonyLiv (BEN)
+[HLS] SonyLiv (TAM)
 [HLS] LOW QUALITY
 
 [INFO] Event: ONE Fighting Championship
@@ -75,209 +75,298 @@
 [DRM] Server 2  FHD
 [HLS] Server 3
 
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
+[INFO] Event: Twenty20 International Women
+[INFO] Date: 11/12/2026
+[INFO] Time: 10:00
+[INFO] Streams Found: 4
+[DRM] TNT SPORTS FHD
+[DRM] SonyLiv PPV - FHD
+[HLS] SonyLiv (Asia)
+[HLS] SonyLiv ALT
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
 [INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
-[INFO] Event: AFC Champions League Two
-[INFO] Date: 09/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: UEFA Champions League
-[INFO] Date: 10/12/2026
-[INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: FIFA Intercontinental Cup
-[INFO] Date: 10/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 6
-[DRM] beIN ENGLISH FHD
-[DRM] beIN SPORTS FHD
-[DRM] SporTV BR FHD
-[DRM] beIN ESPNAOL FHD
-[DRM] beIN SPORTS3 FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] LOW QUALITY
-
-[INFO] Event: LaLiga
-[INFO] Date: 10/12/2026
-[INFO] Time: 02:00
 [INFO] Streams Found: 4
 [DRM] DAZN SPORTS FHD
-[DRM] PREMIER SPORTS FHD
-[DRM] FANCODE FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] SonyLiv (Asia)
 [HLS] LOW QUALITY
 
-[INFO] Event: LaLiga 2
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] LOW QUALITY
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] LOW QUALITY
-
-[INFO] Event: Championship
-[INFO] Date: 10/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 2
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Championship
-[INFO] Date: 10/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 2
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Championship
-[INFO] Date: 10/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] beIN ENGLISH FHD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: Championship
-[INFO] Date: 10/12/2026
-[INFO] Time: 02:45
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
 [INFO] Streams Found: 2
 [DRM] PARAMOUNT+ FHD
 [HLS] LOW QUALITY
 
-[SUMMARY] Events=38
-[SUMMARY] Streams=91
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 6
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SonyLiv (Asia)
+[HLS] TAPMAD FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 7
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] TNT SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] SonyLiv (Asia)
+[HLS] TAPMAD FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[DRM] SonyLiv PPV - FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 5
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 5
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] SonyLiv PPV - FHD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 5
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[HLS] SonyLiv (Asia)
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 6
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] SonyLiv PPV - FHD
+[DRM] TNT SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: UEFA Europa League
+[INFO] Date: 11/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: UEFA Conference League
+[INFO] Date: 11/12/2026
+[INFO] Time: 00:45
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] SonyLiv PPV - FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: Twenty20 International Women
+[INFO] Date: 11/12/2026
+[INFO] Time: 05:30
+[INFO] Streams Found: 1
+[DRM] TNT SPORTS FHD
+
+[INFO] Event: Women's U19 Asia Cup
+[INFO] Date: 11/12/2026
+[INFO] Time: 11:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 11/12/2026
+[INFO] Time: 08:15
+[INFO] Streams Found: 5
+[DRM] TSN SPORTS FHD
+[DRM] TSN4 SPORTS FHD
+[DRM] SKY TOP EVENT
+[DRM] SporTV BR FHD
+[TOKEN_API] NFL LIVE [FHD] (embed)
+
+[SUMMARY] Events=46
+[SUMMARY] Streams=140
