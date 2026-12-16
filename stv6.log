@@ -29,7 +29,7 @@
 [TOKEN_API] WWW HD (embed)
 
 [INFO] Event: Monday Night Raw
-[INFO] Date: 15/12/2026
+[INFO] Date: 22/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 5
 [HLS] CricFy HD
@@ -57,11 +57,13 @@
 [HLS] CRFY Stream
 
 [INFO] Event: Indian Super League
-[INFO] Date: 14/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 3
+[INFO] Date: 16/12/2026
+[INFO] Time: 18:30
+[INFO] Streams Found: 5
+[DRM] PRIME VIDEO FHD
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
+[HLS] SonyLiv (MAL)
 [HLS] LOW QUALITY
 
 [INFO] Event: ONE Fighting Championship
@@ -73,11 +75,12 @@
 [HLS] Server 3
 
 [INFO] Event: International League T20
-[INFO] Date: 14/12/2026
+[INFO] Date: 16/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 8
+[INFO] Streams Found: 9
 [DRM] WILLOW FHD
 [DRM] TNT SPORTS FHD
+[DRM] FANCODE FHD
 [DRM] WILLOW ALT
 [HLS] UNITE8 HIN HD
 [HLS] TEN SPORTS HD
@@ -86,10 +89,11 @@
 [DRM] WILLOW FHD
 
 [INFO] Event: Women's U19 Asia Cup
-[INFO] Date: 14/12/2026
+[INFO] Date: 15/12/2026
 [INFO] Time: 12:00
-[INFO] Streams Found: 9
+[INFO] Streams Found: 10
 [DRM] WILLOW FHD
+[DRM] SonyLiv - FHD
 [DRM] STARZPLAY FHD
 [DRM] WILLOW ALT
 [HLS] SonyLiv (Asia)
@@ -116,27 +120,6 @@
 [DRM] WILLOW ALT
 [HLS] TAPMAD FHD
 
-[INFO] Event: Twenty20 International Women
-[INFO] Date: 15/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 3
-[DRM] TNT SPORTS FHD
-[DRM] PRIME VIDEO FHD
-[HLS] SonyLiv (Asia)
-
-[INFO] Event: Big Bash League
-[INFO] Date: 15/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 8
-[DRM] WILLOW FHD
-[DRM] FANCODE FHD
-[DRM] SKY SPORTS NZ
-[HLS] SKY CRICKET FHD
-[HLS] Cricfy TV FHD
-[DRM] WILLOW ALT
-[HLS] EUROSPORT FHD
-[HLS] TAPMAD FHD
-
 [INFO] Event: Test International, Women
 [INFO] Date: 16/12/2026
 [INFO] Time: 15:00
@@ -149,29 +132,11 @@
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
 
-[INFO] Event: NFL
-[INFO] Date: 14/12/2026
-[INFO] Time: 08:20
-[INFO] Streams Found: 13
-[DRM] NFL GAMEPASS FHD
-[DRM] TSN SPORTS FHD
-[DRM] NBC SPORTS FHD
-[DRM] TSN4 SPORTS FHD
-[DRM] SKY SPORTS DE FHD
-[DRM] SporTV BR FHD
-[HLS] MAIN EVENT FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD (USA)
-[HLS] SERVER 2 HD (USA)
-[HLS] SERVER 3 HD (USA)
-[HLS] SERVER 4 HD (USA)
-[HLS] LOW QUALITY
-
 [INFO] Event: One Day International Women
 [INFO] Date: 15/12/2026
 [INFO] Time: 11:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] FANCODE FHD
 
 [INFO] Event: Big Bash League
 [INFO] Date: 15/12/2026
@@ -201,53 +166,6 @@
 [HLS] FANCODE (IND)
 [HLS] JIO HOTSTAR (IND)
 
-[INFO] Event: Serie A
-[INFO] Date: 15/12/2026
-[INFO] Time: 00:30
-[INFO] Streams Found: 1
-[DRM] beIN ENGLISH FHD
-
-[INFO] Event: Trendyol Süper Lig
-[INFO] Date: 15/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 3
-[DRM] beIN ENGLISH FHD
-[DRM] beIN SPORTS FHD
-[DRM] beIN ESPNAOL FHD
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 15/12/2026
-[INFO] Time: 03:15
-[INFO] Streams Found: 3
-[DRM] beIN SPORTS FHD
-[DRM] beIN ESPNAOL FHD
-[DRM] SportDigital Fussball
-
-[INFO] Event: LaLiga
-[INFO] Date: 15/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[DRM] beIN ENGLISH FHD
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 15/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Serie A
-[INFO] Date: 15/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 1
-[DRM] beIN ENGLISH FHD
-
-[INFO] Event: Premier League
-[INFO] Date: 15/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] SKY SPORTS EPL
-[DRM] USA NETWORK FHD
-
 [INFO] Event: Big Bash League
 [INFO] Date: 16/12/2026
 [INFO] Time: 15:15
@@ -255,10 +173,65 @@
 [HLS] Link 1
 
 [INFO] Event: Twenty20 International Women
-[INFO] Date: 15/12/2026
+[INFO] Date: 16/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 2
+[DRM] FANCODE FHD 1
+[DRM] FANCODE FHD 2
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 16/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 16/12/2026
 [INFO] Time: 01:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=26
-[SUMMARY] Streams=132
+[INFO] Event: Saudi Pro League
+[INFO] Date: 15/12/2026
+[INFO] Time: 21:50
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 16/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: EFL Cup
+[INFO] Date: 16/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 16/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 16/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 16/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Coppa Italia
+[INFO] Date: 16/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=25
+[SUMMARY] Streams=110
