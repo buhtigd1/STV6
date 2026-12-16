@@ -77,31 +77,8 @@
 [INFO] Event: International League T20
 [INFO] Date: 16/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 9
-[DRM] WILLOW FHD
-[DRM] TNT SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] WILLOW ALT
-[HLS] UNITE8 HIN HD
-[HLS] TEN SPORTS HD
-[DRM] ZEE ZEST (IND)
-[DRM] UNITE8 SPORTS (IND)
-[DRM] WILLOW FHD
-
-[INFO] Event: Women's U19 Asia Cup
-[INFO] Date: 15/12/2026
-[INFO] Time: 12:00
-[INFO] Streams Found: 10
-[DRM] WILLOW FHD
-[DRM] SonyLiv - FHD
-[DRM] STARZPLAY FHD
-[DRM] WILLOW ALT
-[HLS] SonyLiv (Asia)
-[HLS] T SPORTS HD
-[HLS] TEN CRICKET HD
-[HLS] SonyLiv (Asia)
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
+[INFO] Streams Found: 1
+[HLS] F
 
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 17/12/2026
@@ -132,25 +109,6 @@
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
 
-[INFO] Event: One Day International Women
-[INFO] Date: 15/12/2026
-[INFO] Time: 11:00
-[INFO] Streams Found: 1
-[DRM] FANCODE FHD
-
-[INFO] Event: Big Bash League
-[INFO] Date: 15/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 8
-[DRM] WILLOW FHD
-[DRM] FANCODE FHD
-[DRM] SKY SPORTS NZ
-[HLS] SKY CRICKET FHD
-[HLS] Cricfy TV FHD
-[DRM] WILLOW ALT
-[HLS] EUROSPORT FHD
-[HLS] TAPMAD FHD
-
 [INFO] Event: One Day International
 [INFO] Date: 16/12/2026
 [INFO] Time: 15:30
@@ -172,66 +130,111 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Twenty20 International Women
+[INFO] Event: Women's U19 Asia Cup
 [INFO] Date: 16/12/2026
-[INFO] Time: 01:00
+[INFO] Time: 12:00
+[INFO] Streams Found: 5
+[DRM] WILLOW FHD
+[DRM] STARZPLAY FHD
+[DRM] WILLOW ALT
+[HLS] SonyLiv (Asia)
+[HLS] T SPORTS HD
+
+[INFO] Event: NBA
+[INFO] Date: 16/12/2026
+[INFO] Time: 11:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 16/12/2026
+[INFO] Time: 07:00
 [INFO] Streams Found: 2
-[DRM] FANCODE FHD 1
-[DRM] FANCODE FHD 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Copa del Rey
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 08:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Copa del Rey
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 08:00
+[INFO] Streams Found: 4
+[DRM] PREMIER SPORTS FHD
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Saudi Pro League
-[INFO] Date: 15/12/2026
-[INFO] Time: 21:50
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Copa del Rey
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[DRM] SPORT1 CZ FHD
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: EFL Cup
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 07:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Copa del Rey
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 08:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Saudi Pro League
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 07:30
+[INFO] Streams Found: 5
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Copa del Rey
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Time: 07:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
-[INFO] Event: Coppa Italia
+[INFO] Event: NHL
 [INFO] Date: 16/12/2026
-[INFO] Time: 03:00
+[INFO] Time: 09:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 16/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 16/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: Indian Premier League Auction 2027
+[INFO] Date: 16/12/2026
+[INFO] Time: 14:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=25
-[SUMMARY] Streams=110
+[SUMMARY] Events=26
+[SUMMARY] Streams=108
