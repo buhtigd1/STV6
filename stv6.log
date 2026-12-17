@@ -1,18 +1,53 @@
-[INFO] Event: One Day International
-[INFO] Date: 16/12/2026
-[INFO] Time: 15:30
-[INFO] Streams Found: 11
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[DRM] TNT SPORTS FHD
-[HLS] TAPMAD FHD
-[DRM] HOTSTAR ENG (IND)
-[DRM] HOTSTAR HIN (IND)
-[HLS] FANCODE (IND)
-[HLS] SS HINDI - IN
-[HLS] SS HINDI HD - IN
-[HLS] SS TAMIL - iN
-[HLS] SS TELUGU - IN
+[INFO] Event: EFL Cup
+[INFO] Date: 17/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 9
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] beIN ENGLISH FHD
+[DRM] FANCODE FHD
+[DRM] NOVA SPORTS FHD
+[HLS] SKY FOOTBALL HD
+[HLS] SPORTSCAST FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
+
+[INFO] Event: Coppa Italia
+[INFO] Date: 17/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 9
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] DAZN SPORTS FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] D SPORTS FHD
+[DRM] SPORT1 CZ FHD
+[DRM] ITALIA1 SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
+
+[INFO] Event: Copa del Rey
+[INFO] Date: 17/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 5
+[DRM] PREMIER SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] DAZN DE FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
+
+[INFO] Event: EFL Cup
+[INFO] Date: 17/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 8
+[DRM] DAZN SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] beIN ENGLISH FHD
+[DRM] SKY SPORT MIX FHD
+[DRM] CBS SPORTS FHD
+[HLS] SPORTSCAST FHD
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
@@ -88,7 +123,7 @@
 [HLS] CRFY Stream
 
 [INFO] Event: Indian Super League
-[INFO] Date: 16/12/2026
+[INFO] Date: 17/12/2026
 [INFO] Time: 18:30
 [INFO] Streams Found: 3
 [HLS] SonyLiv (ENG)
@@ -104,7 +139,7 @@
 [HLS] Server 3
 
 [INFO] Event: International League T20
-[INFO] Date: 16/12/2026
+[INFO] Date: 17/12/2026
 [INFO] Time: 21:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
@@ -119,7 +154,7 @@
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 17/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 12
+[INFO] Streams Found: 8
 [DRM] WILLOW FHD
 [DRM] TNT SPORTS FHD
 [DRM] FANCODE FHD
@@ -128,24 +163,10 @@
 [HLS] TEN SPORTS HD
 [HLS] PTV SPORTS HD
 [HLS] LOW QUALITY
-[DRM] TNT SPORTS FHD
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TAPMAD FHD
-
-[INFO] Event: Test International, Women
-[INFO] Date: 16/12/2026
-[INFO] Time: 15:00
-[INFO] Streams Found: 5
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] SKY CRICKET FHD
-[HLS] A SPORTS HD
-[HLS] HOTSTAR (IND)
 
 [INFO] Event: Women's U19 Asia Cup
-[INFO] Date: 16/12/2026
-[INFO] Time: 16:00
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:00
 [INFO] Streams Found: 4
 [DRM] WILLOW FHD
 [DRM] STARZPLAY FHD
@@ -155,152 +176,294 @@
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: EFL Cup
-[INFO] Date: 17/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[DRM] FANCODE FHD
+[HLS] Cricfy Live
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DAZN SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Coppa Italia
-[INFO] Date: 17/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 17/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 16/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] LOW QUALITY
 
 [INFO] Event: Eurojackpot KNVB Beker
 [INFO] Date: 17/12/2026
 [INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: EFL Cup
-[INFO] Date: 17/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] D SPORTS FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Taça de Portugal
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] beIN SPORTS FHD
+[DRM] beIN ESPNAOL FHD
+[DRM] beIN SPORTS 3 FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: Copa del Rey
 [INFO] Date: 17/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] DAZN SPORTS FHD
+[HLS] Cricfy Live
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: FIFA Intercontinental Cup
-[INFO] Date: 16/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 16/12/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 16/12/2026
-[INFO] Time: 21:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Women's Champions League
 [INFO] Date: 17/12/2026
 [INFO] Time: 03:00
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] LOW QUALITY
+
+[INFO] Event: Eurojackpot KNVB Beker
+[INFO] Date: 17/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 3
+[DRM] D SPORTS FHD
+[DRM] SportDigital Fussball
+[HLS] LOW QUALITY
+
+[INFO] Event: Eurojackpot KNVB Beker
+[INFO] Date: 17/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 1
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 7
+[HLS] NBA PASS FHD
+[HLS] SKY MAIN EVENT
+[HLS] Cricfy NBA FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 7
+[DRM] TSN SPORTS FHD
+[DRM] TSN3 SPORTS FHD
+[DRM] TSN4 SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 08:30
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 17/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 17/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 17/12/2026
+[INFO] Time: 10:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=38
-[SUMMARY] Streams=114
+[INFO] Event: NHL
+[INFO] Date: 17/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 17/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[SUMMARY] Events=52
+[SUMMARY] Streams=207
