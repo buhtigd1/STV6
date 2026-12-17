@@ -74,8 +74,11 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 17/12/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] SonyLiv (ENG)
+[HLS] SonyLiv (HIN)
+[HLS] SonyLiv (BEN)
+[HLS] LOW QUALITY
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 18/12/2026
@@ -88,8 +91,15 @@
 [INFO] Event: International League T20
 [INFO] Date: 17/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] WILLOW FHD
+[DRM] TNT SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] WILLOW ALT
+[HLS] UNITE8 HIN HD
+[HLS] TEN SPORTS HD
+[DRM] ZEE ZEST (IND)
+[DRM] UNITE8 SPORTS (IND)
 
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 18/12/2026
@@ -134,18 +144,6 @@
 [INFO] Time: 11:30
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: Mens CWC Qualifiers Playoff
-[INFO] Date: 17/12/2026
-[INFO] Time: 10:15
-[INFO] Streams Found: 1
-[DRM] ICC TV FHD
-
-[INFO] Event: Mens CWC Qualifiers Playoff
-[INFO] Date: 17/12/2026
-[INFO] Time: 10:15
-[INFO] Streams Found: 1
-[DRM] ICC TV FHD
 
 [INFO] Event: Taça de Portugal
 [INFO] Date: 18/12/2026
@@ -198,8 +196,9 @@
 [INFO] Event: Saudi Pro League
 [INFO] Date: 17/12/2026
 [INFO] Time: 21:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: UEFA Conference League
 [INFO] Date: 18/12/2026
@@ -338,5 +337,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=48
-[SUMMARY] Streams=100
+[SUMMARY] Events=46
+[SUMMARY] Streams=109
