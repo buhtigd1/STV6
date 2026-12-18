@@ -1,39 +1,3 @@
-[INFO] Event: EFL Cup
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 9
-[DRM] beIN ENGLISH FHD
-[DRM] SKY SPORT PL FHD
-[DRM] CBS SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] NOVA SPORTS FHD
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 6
-[DRM] TNT SPORTS FHD
-[DRM] PREMIER SPORTS FHD
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-[DRM] DAZN SPORTS FHD
-[HLS] Bein AR HD
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 6
-[DRM] PREMIER SPORTS FHD
-[DRM] FANCODE FHD
-[DRM] DAZN DE FHD
-[HLS] ESPN DEPORTES HD
-[HLS] Cricfy TV+ HD
-[HLS] LOW QUALITY
-
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
 [INFO] Time: 16:00
@@ -68,7 +32,7 @@
 [TOKEN_API] DAZN ESPANOL [FHD] (embed)
 
 [INFO] Event: WWE Friday Night SmackDown
-[INFO] Date: 18/12/2026
+[INFO] Date: 19/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 7
 [DRM] USA TV (US VPN)
@@ -150,214 +114,53 @@
 [INFO] Event: Women's U19 Asia Cup
 [INFO] Date: 18/12/2026
 [INFO] Time: 12:00
-[INFO] Streams Found: 4
+[INFO] Streams Found: 5
 [DRM] WILLOW FHD
+[DRM] SonyLiv - FHD
 [DRM] STARZPLAY FHD
 [DRM] WILLOW ALT
 [HLS] SonyLiv (Asia)
 
-[INFO] Event: One Day International Women
-[INFO] Date: 18/12/2026
-[INFO] Time: 05:00
-[INFO] Streams Found: 1
-[DRM] TNT SPORTS FHD
-
 [INFO] Event: Basil D'Oliveira Trophy
 [INFO] Date: 18/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 6
+[INFO] Streams Found: 7
 [DRM] WILLOW FHD
+[DRM] FANCODE FHD
+[HLS] SKY CRICKET FHD
 [DRM] WILLOW ALT
 [HLS] TAPMAD FHD
-[DRM] FANCODE FHD
+[HLS] EUROSPORT EN FHD
 [HLS] LOW QUALITY
-[HLS] SKY CRICKET FHD
 
 [INFO] Event: One Day International Women
 [INFO] Date: 18/12/2026
 [INFO] Time: 11:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Taça de Portugal
-[INFO] Date: 18/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 3
-[DRM] beIN SPORTS FHD
-[DRM] beIN ESPNAOL FHD
-[HLS] CRICFY LOW
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
 [INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: Taça de Portugal
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:45
-[INFO] Streams Found: 2
-[DRM] beIN SPORTS FHD
-[HLS] beIN XTRA ES FHD
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[DRM] SPORT 2 CZ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 6
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] TNT SPORTS FHD
-[HLS] Cricfy TV+ HD
-[HLS] SonyLiv (Asia)
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[HLS] SonyLiv (Asia)
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[HLS] SonyLiv (Asia)
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[DRM] TNT SPORTS FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 5
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] SPORT 1 CZ FHD
-[HLS] SonyLiv (Asia)
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: League Two
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[DRM] beIN ENGLISH FHD
-
-[INFO] Event: Copa del Rey
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] DAZN SPORTS FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] DAZN SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[HLS] SonyLiv (Asia)
-[HLS] LOW QUALITY
-
-[INFO] Event: UEFA Conference League
-[INFO] Date: 18/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] LOW QUALITY
+[DRM] FANCODE FHD
+[HLS] FANCODE (IND)
 
 [INFO] Event: Big Bash League
 [INFO] Date: 18/12/2026
 [INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] TAPMAD FHD
+
+[INFO] Event: Mens CWC Qualifiers Playoff
+[INFO] Date: 18/12/2026
+[INFO] Time: 10:15
+[INFO] Streams Found: 2
+[DRM] ICC TV FHD
+[DRM] ICC TV (NEPALI)
 
 [INFO] Event: Mens CWC Qualifiers Playoff
 [INFO] Date: 18/12/2026
 [INFO] Time: 10:15
 [INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Mens CWC Qualifiers Playoff
-[INFO] Date: 18/12/2026
-[INFO] Time: 10:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] ICC TV
 
 [INFO] Event: Mens CWC Qualifiers Playoff
 [INFO] Date: 20/12/2026
@@ -384,29 +187,10 @@
 [HLS] Link 1
 
 [INFO] Event: NBA
-[INFO] Date: 18/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 3
-[HLS] SERVER 1 HD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: NBA
 [INFO] Date: 19/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 6
-[DRM] TSN SPORTS FHD
-[HLS] NBA PASS FHD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
 
 [INFO] Event: NBA
 [INFO] Date: 19/12/2026
@@ -469,42 +253,10 @@
 [HLS] Link 1
 
 [INFO] Event: NBA
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 4
-[HLS] NBA PASS FHD
-[HLS] SERVER 1 HD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
-
-[INFO] Event: NBA
 [INFO] Date: 19/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 4
-[DRM] PREMIER SPORTS FHD
-[DRM] SKY SPORTS MIX FHD
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 19/12/2026
@@ -525,39 +277,10 @@
 [HLS] Link 1
 
 [INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[DRM] PREMIER SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
-[INFO] Event: NHL
 [INFO] Date: 19/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 19/12/2026
@@ -583,13 +306,6 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] LOW QUALITY
-
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 19/12/2026
 [INFO] Time: 08:00
@@ -608,24 +324,107 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 18/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 14
-[DRM] TSN SPORTS FHD
-[DRM] TSN 3 SPORTS FHD
-[DRM] SKY SPORTS DE FHD
-[DRM] SporTV BR FHD
-[HLS] MAIN EVENT FHD
-[HLS] Cricfy NFL HD
-[HLS] Cricfy NFL FHD
-[HLS] NOW SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SERVER 3 HD
-[HLS] SERVER 4 HD
-[HLS] HD QUALITY
-[HLS] LOW QUALITY
+[INFO] Event: Serie A
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[SUMMARY] Events=80
-[SUMMARY] Streams=229
+[INFO] Event: Serie A
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: 2. Bundesliga
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trendyol Süper Lig
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Bundesliga
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 18/12/2026
+[INFO] Time: 20:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 18/12/2026
+[INFO] Time: 21:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: 2. Bundesliga
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Coupe de France
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Trendyol Süper Lig
+[INFO] Date: 19/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Coupe de France
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Coupe de France
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: VriendenLoterij Eredivisie
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Coupe de France
+[INFO] Date: 19/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 19/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: One Day International
+[INFO] Date: 19/12/2026
+[INFO] Time: 15:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: ICC Women's Championship
+[INFO] Date: 19/12/2026
+[INFO] Time: 19:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=60
+[SUMMARY] Streams=128
