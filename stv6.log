@@ -93,13 +93,13 @@
 [DRM] TNT SPORTS FHD
 [DRM] FANCODE FHD
 [DRM] WILLOW ALT
-[HLS] UNITE8 HIN HD
+[HLS] ZEE5 HINDI FHD
+[HLS] UNITE8 HINDI HD
 [HLS] TEN SPORTS HD
-[DRM] ZEE ZEST (IND)
 [DRM] UNITE8 SPORTS (IND)
 
 [INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 18/12/2026
+[INFO] Date: 19/12/2026
 [INFO] Time: 07:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
@@ -112,8 +112,8 @@
 [HLS] LOW QUALITY
 
 [INFO] Event: Women's U19 Asia Cup
-[INFO] Date: 18/12/2026
-[INFO] Time: 12:00
+[INFO] Date: 20/12/2026
+[INFO] Time: 16:00
 [INFO] Streams Found: 5
 [DRM] WILLOW FHD
 [DRM] SonyLiv - FHD
@@ -134,33 +134,11 @@
 [HLS] LOW QUALITY
 
 [INFO] Event: One Day International Women
-[INFO] Date: 18/12/2026
+[INFO] Date: 20/12/2026
 [INFO] Time: 11:30
 [INFO] Streams Found: 2
 [DRM] FANCODE FHD
 [HLS] FANCODE (IND)
-
-[INFO] Event: Big Bash League
-[INFO] Date: 18/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 4
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] TAPMAD FHD
-
-[INFO] Event: Mens CWC Qualifiers Playoff
-[INFO] Date: 18/12/2026
-[INFO] Time: 10:15
-[INFO] Streams Found: 2
-[DRM] ICC TV FHD
-[DRM] ICC TV (NEPALI)
-
-[INFO] Event: Mens CWC Qualifiers Playoff
-[INFO] Date: 18/12/2026
-[INFO] Time: 10:15
-[INFO] Streams Found: 1
-[DRM] ICC TV
 
 [INFO] Event: Mens CWC Qualifiers Playoff
 [INFO] Date: 20/12/2026
@@ -357,14 +335,16 @@
 [INFO] Event: Saudi Pro League
 [INFO] Date: 18/12/2026
 [INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] LOW QUALITY
+[HLS] HD QUALITY
 
 [INFO] Event: Saudi Pro League
 [INFO] Date: 18/12/2026
 [INFO] Time: 21:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 19/12/2026
@@ -426,5 +406,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=60
-[SUMMARY] Streams=128
+[SUMMARY] Events=57
+[SUMMARY] Streams=123
