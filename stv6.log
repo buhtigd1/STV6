@@ -137,8 +137,15 @@
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] WILLOW FHD
+[DRM] TNT SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] WILLOW ALT
+[HLS] TAPMAD FHD
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] LOW QUALITY
 
 [INFO] Event: Women's U19 Asia Cup
 [INFO] Date: 18/12/2026
@@ -379,6 +386,79 @@
 [INFO] Event: NBA
 [INFO] Date: 18/12/2026
 [INFO] Time: 09:00
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 18/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 6
+[DRM] TSN SPORTS FHD
+[HLS] NBA PASS FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 19/12/2026
+[INFO] Time: 07:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
@@ -391,74 +471,11 @@
 [INFO] Event: NBA
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 19/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 18/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] NBA PASS FHD
+[HLS] SERVER 1 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: NBA
 [INFO] Date: 19/12/2026
@@ -469,28 +486,33 @@
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 18/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 4
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORTS MIX FHD
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
+
+[INFO] Event: NHL
+[INFO] Date: 19/12/2026
 [INFO] Time: 09:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: NHL
-[INFO] Date: 18/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 19/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
 [INFO] Date: 19/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 1
@@ -505,14 +527,17 @@
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PREMIER SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 19/12/2026
@@ -523,14 +548,16 @@
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 19/12/2026
@@ -559,8 +586,9 @@
 [INFO] Event: NHL
 [INFO] Date: 18/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 19/12/2026
@@ -583,8 +611,21 @@
 [INFO] Event: NFL
 [INFO] Date: 18/12/2026
 [INFO] Time: 08:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 14
+[DRM] TSN SPORTS FHD
+[DRM] TSN 3 SPORTS FHD
+[DRM] SKY SPORTS DE FHD
+[DRM] SporTV BR FHD
+[HLS] MAIN EVENT FHD
+[HLS] Cricfy NFL HD
+[HLS] Cricfy NFL FHD
+[HLS] NOW SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] SERVER 4 HD
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [SUMMARY] Events=80
-[SUMMARY] Streams=188
+[SUMMARY] Streams=229
