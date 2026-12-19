@@ -1,3 +1,15 @@
+[INFO] Event: One Day International
+[INFO] Date: 19/12/2026
+[INFO] Time: 15:30
+[INFO] Streams Found: 7
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[DRM] TNT FHD
+[HLS] TAPMAD FHD
+[DRM] HOTSTAR HIN (IND)
+[DRM] HOTSTAR ENG (IND)
+[HLS] SD SERVER
+
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
 [INFO] Time: 16:00
@@ -86,7 +98,7 @@
 [HLS] Server 3
 
 [INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 19/12/2026
+[INFO] Date: 20/12/2026
 [INFO] Time: 07:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
@@ -111,13 +123,12 @@
 [INFO] Event: Basil D'Oliveira Trophy
 [INFO] Date: 19/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 7
+[INFO] Streams Found: 6
 [DRM] WILLOW FHD
+[DRM] WILLOW ALT
 [DRM] FANCODE FHD
 [HLS] SKY CRICKET FHD
-[DRM] WILLOW ALT
 [HLS] TAPMAD FHD
-[HLS] EUROSPORT EN FHD
 [HLS] SD SERVER
 
 [INFO] Event: One Day International Women
@@ -151,29 +162,31 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: One Day International
-[INFO] Date: 19/12/2026
-[INFO] Time: 15:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: ICC Women's Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] HOTSTAR (IND)
 
 [INFO] Event: Big Bash League
 [INFO] Date: 19/12/2026
 [INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] TAPMAD FHD
+[HLS] SD SERVER
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] SKY BUNDESLIGA FHD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga
 [INFO] Date: 19/12/2026
@@ -244,8 +257,9 @@
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] SKY BUNDESLIGA FHD
+[HLS] SD SERVER
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 20/12/2026
@@ -310,14 +324,15 @@
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] SKY BUNDESLIGA FHD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 19/12/2026
 [INFO] Time: 20:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Laliga Hypermotion ES
 
 [INFO] Event: Bundesliga
 [INFO] Date: 19/12/2026
@@ -334,8 +349,13 @@
 [INFO] Event: LaLiga
 [INFO] Date: 19/12/2026
 [INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] DZ Multi Commentary
+[DRM] FANCODE FHD
+[DRM] D SPORTS FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 20/12/2026
@@ -388,14 +408,15 @@
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 20/12/2026
@@ -425,7 +446,7 @@
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
@@ -460,14 +481,17 @@
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DZ SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] CBS SPORTS FHD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: Trendyol Süper Lig
 [INFO] Date: 19/12/2026
@@ -478,14 +502,17 @@
 [INFO] Event: Women's Super League
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] SKY SPORTS EPL
+[HLS] SD SERVER
 
 [INFO] Event: Women's Super League
 [INFO] Date: 19/12/2026
 [INFO] Time: 19:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -625,11 +652,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Trendyol Süper Lig
-[INFO] Date: 19/12/2026
-[INFO] Time: 17:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[SUMMARY] Events=96
-[SUMMARY] Streams=153
+[SUMMARY] Events=95
+[SUMMARY] Streams=179
