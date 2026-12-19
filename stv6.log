@@ -1,15 +1,3 @@
-[INFO] Event: One Day International
-[INFO] Date: 19/12/2026
-[INFO] Time: 15:30
-[INFO] Streams Found: 7
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[DRM] TNT FHD
-[HLS] TAPMAD FHD
-[DRM] HOTSTAR HIN (IND)
-[DRM] HOTSTAR ENG (IND)
-[HLS] SD SERVER
-
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
 [INFO] Time: 16:00
@@ -42,6 +30,17 @@
 [TOKEN_API] SKY SPORTS [FHD] (embed)
 [TOKEN_API] APPLE TV [FHD] (embed)
 [TOKEN_API] DAZN ESPANOL [FHD] (embed)
+
+[INFO] Event: Serie A
+[INFO] Date: 19/12/2026
+[INFO] Time: 21:00
+[INFO] Streams Found: 6
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] DZ IT FHD
+[DRM] SPORT1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: WWE Friday Night SmackDown
 [INFO] Date: 26/12/2026
@@ -112,7 +111,7 @@
 
 [INFO] Event: Women's U19 Asia Cup
 [INFO] Date: 20/12/2026
-[INFO] Time: 16:00
+[INFO] Time: 12:00
 [INFO] Streams Found: 5
 [DRM] WILLOW FHD
 [DRM] SonyLiv - FHD
@@ -121,7 +120,7 @@
 [HLS] SonyLiv (Asia)
 
 [INFO] Event: Basil D'Oliveira Trophy
-[INFO] Date: 19/12/2026
+[INFO] Date: 20/12/2026
 [INFO] Time: 15:00
 [INFO] Streams Found: 6
 [DRM] WILLOW FHD
@@ -162,55 +161,40 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: ICC Women's Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 3
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] HOTSTAR (IND)
-
-[INFO] Event: Big Bash League
-[INFO] Date: 19/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 6
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] TAPMAD FHD
-[HLS] SD SERVER
-
-[INFO] Event: 2. Bundesliga
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 2
-[DRM] SKY BUNDESLIGA FHD
-[HLS] SD SERVER
-
 [INFO] Event: LaLiga
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] DZ SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Cricfy TV
 
 [INFO] Event: LaLiga
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] DZ SPORTS FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] FANCODE FHD
+[DRM] D SPORTS FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] SD SERVER
+[HLS] Cricfy TV+ HD
 
 [INFO] Event: Coupe de France
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 20/12/2026
@@ -222,31 +206,37 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Laliga Hypermotion ES
 
 [INFO] Event: Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] DZ SPORTS FHD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:15
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Laliga Hypermotion ES
 
 [INFO] Event: Coupe de France
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: Serie A
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] DZ Multi Commentary
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SPORT1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 20/12/2026
@@ -255,41 +245,51 @@
 [HLS] Link 1
 
 [INFO] Event: 2. Bundesliga
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 2
-[DRM] SKY BUNDESLIGA FHD
-[HLS] SD SERVER
-
-[INFO] Event: 2. Bundesliga
 [INFO] Date: 20/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] SKY BUNDESLIGA FHD
+[DRM] SKY TOP EVENT FHD
+[HLS] SD SERVER
 
 [INFO] Event: Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] DZ SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Bundesliga
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] DZ SPORTS FHD
+[DRM] SKY SPORT DE FHD
+[HLS] SD SERVER
+[HLS] Cricfy TV+ HD
 
 [INFO] Event: Serie A
 [INFO] Date: 20/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] BN ENG FHD
+[DRM] DZ IT FHD
+[DRM] SPORT1 CZ FHD
+[DRM] DZ DE FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] DZ SPORTS FHD
+[DRM] SKY SPORT DE FHD
+[HLS] SD SERVER
 
 [INFO] Event: Serie A
 [INFO] Date: 20/12/2026
@@ -301,120 +301,110 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
+
+[INFO] Event: Coupe de France
+[INFO] Date: 20/12/2026
+[INFO] Time: 00:00
+[INFO] Streams Found: 2
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Coupe de France
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
 [INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Coupe de France
-[INFO] Date: 20/12/2026
-[INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: 2. Bundesliga
 [INFO] Date: 20/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: 2. Bundesliga
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 2
-[DRM] SKY BUNDESLIGA FHD
-[HLS] SD SERVER
-
-[INFO] Event: LaLiga 2
-[INFO] Date: 19/12/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 1
-[DRM] Laliga Hypermotion ES
 
 [INFO] Event: Bundesliga
 [INFO] Date: 19/12/2026
 [INFO] Time: 21:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] DZ SPORTS FHD
+[DRM] SKY SPORT DE FHD
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: LaLiga
-[INFO] Date: 19/12/2026
-[INFO] Time: 20:00
-[INFO] Streams Found: 6
+[INFO] Streams Found: 8
 [DRM] DZ Multi Commentary
+[DRM] BN ENG FHD
 [DRM] FANCODE FHD
-[DRM] D SPORTS FHD
 [DRM] ESPN DEPORTES FHD
+[HLS] ESPN DEPORTES HD
 [HLS] Cricfy TV+ HD
+[HLS] HD SERVER
 [HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:30
 [INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Serie A
-[INFO] Date: 19/12/2026
-[INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Laliga Hypermotion ES
 
 [INFO] Event: Saudi Super Cup
 [INFO] Date: 19/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] DZ SPORTS FHD
+[DRM] FOX SPORTS FHD
+[DRM] FOX DEPORTES
+[DRM] SportDigital Fussball
+[DRM] SporTV BR FHD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT PL FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] FUBO SPORTS FHD
+[DRM] FUBO SPORTS ALT
+[DRM] SKY SPORT PL FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] FUBO SPORTS FHD
+[DRM] FUBO SPORTS ALT
+[DRM] SKY SPORT PL FHD
+[HLS] PEACOCK HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
+[INFO] Streams Found: 4
+[DRM] FUBO SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
 [HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
-[INFO] Time: 19:30
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] SD SERVER
 
@@ -422,97 +412,71 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
 [HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
+
+[INFO] Event: Championship
+[INFO] Date: 19/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
+
+[INFO] Event: Championship
+[INFO] Date: 19/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
+
+[INFO] Event: Championship
+[INFO] Date: 19/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 2
+[DRM] PARAMOUNT+ FHD
+[HLS] SD SERVER
 
 [INFO] Event: Coupe de France
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] BN SPORTS FHD
+[DRM] BN ES FHD
+[DRM] BN SPORTS 3 FHD
 
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:45
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: VriendenLoterij Eredivisie
 [INFO] Date: 19/12/2026
 [INFO] Time: 22:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 4
-[DRM] DZ SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] CBS SPORTS FHD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
 [HLS] SD SERVER
 
 [INFO] Event: Trendyol Süper Lig
 [INFO] Date: 19/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Women's Super League
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:45
 [INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[HLS] SKY SPORTS EPL
-[HLS] SD SERVER
-
-[INFO] Event: Women's Super League
-[INFO] Date: 19/12/2026
-[INFO] Time: 19:45
-[INFO] Streams Found: 2
-[DRM] PARAMOUNT+ FHD
-[HLS] SD SERVER
+[DRM] BN SPORTS FHD
+[DRM] BN ES FHD
+[HLS] Cricfy Live
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -529,8 +493,9 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -547,8 +512,11 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 00:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] SKY SPORTS MIX
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -595,14 +563,18 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division II National Championship
 [INFO] Date: 20/12/2026
@@ -626,13 +598,13 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NCAA Division FCS
 [INFO] Date: 20/12/2026
 [INFO] Time: 04:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NFL
 [INFO] Date: 20/12/2026
@@ -650,7 +622,7 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:30
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
-[SUMMARY] Events=95
-[SUMMARY] Streams=179
+[SUMMARY] Events=80
+[SUMMARY] Streams=226
