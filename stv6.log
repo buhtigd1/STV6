@@ -545,8 +545,11 @@
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
@@ -572,8 +575,9 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 20/12/2026
 [INFO] Time: 03:30
-[INFO] Streams Found: 2
+[INFO] Streams Found: 3
 [HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
 [HLS] SD SERVER
 
 [INFO] Event: NCAA Division II National Championship
@@ -615,8 +619,16 @@
 [INFO] Event: NFL
 [INFO] Date: 20/12/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] TSN SPORTS FHD
+[DRM] TSN 3 SPORTS FHD
+[DRM] FOX DEPORTES
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] SERVER 4 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 20/12/2026
@@ -625,4 +637,4 @@
 [HLS] SD SERVER
 
 [SUMMARY] Events=80
-[SUMMARY] Streams=226
+[SUMMARY] Streams=238
