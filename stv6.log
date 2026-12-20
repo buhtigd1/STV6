@@ -481,8 +481,9 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -500,14 +501,17 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PREMIER SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -521,8 +525,9 @@
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -533,14 +538,23 @@
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] BULLS (IN-ARENA)
+[HLS] MAVERICKS (IN-ARENA)
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
 [INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] LAKERS (IN-ARENA)
+[HLS] NUGGETS (IN-ARENA)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
@@ -554,14 +568,18 @@
 [INFO] Event: NBA
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] MAGIC (IN-ARENA)
+[HLS] HAWKS (IN-ARENA)
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 20/12/2026
@@ -590,13 +608,17 @@
 [INFO] Date: 20/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 20/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division III National Championship
 [INFO] Date: 20/12/2026
@@ -613,8 +635,17 @@
 [INFO] Event: NFL
 [INFO] Date: 20/12/2026
 [INFO] Time: 08:20
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 10
+[DRM] DZ SPORTS FHD
+[DRM] TSN SPORTS FHD
+[DRM] TSN 3 SPORTS FHD
+[DRM] TSN 4 SPORTS FHD
+[HLS] Cricfy NFL HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NFL
 [INFO] Date: 20/12/2026
@@ -637,4 +668,4 @@
 [HLS] SD SERVER
 
 [SUMMARY] Events=80
-[SUMMARY] Streams=238
+[SUMMARY] Streams=269
