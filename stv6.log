@@ -219,25 +219,37 @@
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] PISTON (IN ARENA - FHD)
+[HLS] CELTICS (IN ARENA - FHD)
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] SPURS (IN ARENA - FHD)
+[HLS] PELICANS (IN ARENA - FHD)
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HEAT (IN-ARENA)
+[HLS] KINGS (IN-ARENA)
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 04:00
-[INFO] Streams Found: 3
+[INFO] Streams Found: 5
+[HLS] NBA SUN FHD
+[HLS] NBA GRIZZLIES FHD
 [HLS] SERVER 1 HD
 [HLS] HD SERVER
 [HLS] SD SERVER
@@ -245,20 +257,28 @@
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] JAZZ (IN-ARENA)
+[HLS] CAVALIERS (IN-ARENA)
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] THUNDER (IN ARENA - FHD)
+[HLS] HAWKS (IN ARENA - FHD)
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 21/12/2026
@@ -270,44 +290,52 @@
 [INFO] Date: 21/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NHL
 [INFO] Date: 21/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NHL
 [INFO] Date: 21/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 21/12/2026
-[INFO] Time: 05:00
-[INFO] Streams Found: 2
+[INFO] Streams Found: 3
 [DRM] PREMIER SPORTS FHD
 [HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 21/12/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
+[INFO] Streams Found: 5
+[DRM] SPORTSNET FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORT MIX
 [HLS] SERVER 1 HD
+[HLS] SD SERVER
+
+[INFO] Event: NHL
+[INFO] Date: 21/12/2026
+[INFO] Time: 05:00
+[INFO] Streams Found: 3
+[DRM] PRIME VIDEO FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 21/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 21/12/2026
 [INFO] Time: 06:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NFL
 [INFO] Date: 21/12/2026
@@ -330,7 +358,8 @@
 [INFO] Event: NFL
 [INFO] Date: 21/12/2026
 [INFO] Time: 04:05
-[INFO] Streams Found: 4
+[INFO] Streams Found: 5
+[DRM] NFL GAMEPASS FHD
 [HLS] SERVER 1 HD
 [HLS] SERVER 2 HD
 [HLS] SERVER 3 HD
@@ -378,7 +407,8 @@
 [INFO] Event: NFL
 [INFO] Date: 21/12/2026
 [INFO] Time: 04:25
-[INFO] Streams Found: 4
+[INFO] Streams Found: 5
+[DRM] NFL GAMEPASS FHD
 [HLS] SERVER 1 HD
 [HLS] SERVER 2 HD
 [HLS] SERVER 3 HD
@@ -387,7 +417,8 @@
 [INFO] Event: NFL
 [INFO] Date: 21/12/2026
 [INFO] Time: 04:25
-[INFO] Streams Found: 5
+[INFO] Streams Found: 6
+[DRM] NFL GAMEPASS FHD
 [DRM] TSN SPORTS FHD
 [HLS] SERVER 1 HD
 [HLS] SERVER 2 HD
@@ -449,4 +480,4 @@
 [DRM] NFL GAMEPASS FHD
 
 [SUMMARY] Events=50
-[SUMMARY] Streams=200
+[SUMMARY] Streams=231
