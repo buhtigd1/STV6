@@ -44,7 +44,7 @@
 [TOKEN_API] WWW HD (embed)
 
 [INFO] Event: Monday Night Raw
-[INFO] Date: 22/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 5
 [HLS] CricFy HD
@@ -99,71 +99,27 @@
 [HLS] TAPMAD FHD
 [HLS] SD SERVER
 
-[INFO] Event: LaLiga 2
-[INFO] Date: 22/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 1
-[DRM] Laliga Hypermotion ES
-
-[INFO] Event: LaLiga
-[INFO] Date: 22/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 9
-[DRM] DZ (Multi-Audio)
-[DRM] PREMIER SPORTS FHD
-[DRM] BN ENG FHD
-[DRM] FANCODE FHD
-[DRM] D SPORTS FHD
-[HLS] TAPMAD - FHD
-[HLS] Cricfy TV+ HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 22/12/2026
-[INFO] Time: 03:45
-[INFO] Streams Found: 5
-[DRM] BN SPORTS FHD
-[DRM] D SPORTS FHD
-[DRM] SportDigital Fussball
-[DRM] BN ES FHD
-[DRM] BN SPORTS 3 FHD
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 22/12/2026
-[INFO] Time: 01:45
-[INFO] Streams Found: 2
-[DRM] BN ES FHD
-[DRM] D SPORTS FHD
-
 [INFO] Event: Big Bash League
 [INFO] Date: 22/12/2026
 [INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 11
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] SKY CRICKET FHD
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] TAPMAD FHD
+[HLS] SandBrix HD
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TAPMAD FHD
+[HLS] LOW QUALITY
 
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 23/12/2026
 [INFO] Time: 19:30
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 22/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 12
-[DRM] FUBO SPORTS FHD
-[HLS] SKY SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[DRM] FUBO SPORTS ALT
-[HLS] USA NETWORK HD
-[HLS] Cricfy Live
-[HLS] BN ARABIC HD
-[HLS] HD SERVER EN
-[HLS] HD SERVER
-[HLS] HD SERVER CN
-[HLS] BN ARABIC SD
-[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
@@ -190,51 +146,10 @@
 [HLS] Link 1
 
 [INFO] Event: NHL
-[INFO] Date: 22/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 09:40
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 22/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 3
-[DRM] PREMIER SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-
-[INFO] Event: NHL
-[INFO] Date: 22/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 5
-[DRM] PREMIER SPORTS FHD
-[DRM] SKY SPORTS MIX
-[DRM] SKY TOP EVENT
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NHL
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[DRM] PREMIER SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
@@ -273,122 +188,22 @@
 [HLS] Link 1
 
 [INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 10:30
-[INFO] Streams Found: 5
-[HLS] CLIPPERS (IN-ARENA FHD)
-[HLS] NUGGETS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] KINGS (IN-ARENA FHD)
-[HLS] MAGIC (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 4
-[HLS] PELICANS (IN-ARENA FHD)
-[HLS] GRIZZLIES (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 7
-[DRM] TSN SPORTS FHD
-[HLS] KNICKS (IN-ARENA FHD)
-[HLS] NBC SPORTS (IN-ARENA)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 6
-[HLS] 76ERS (IN-ARENA FHD)
-[HLS] HORNETS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 5
-[HLS] NETS (IN-ARENA FHD)
-[HLS] TRAIL BLAZERS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 23/12/2026
 [INFO] Time: 10:30
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 4
-[HLS] SPURS (IN-ARENA FHD)
-[HLS] BUCKS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 4
-[HLS] SUNS (IN-ARENA FHD)
-[HLS] TIMBERWOLVES (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 6
-[HLS] LAKERS (IN-ARENA FHD)
-[HLS] PACERS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 22/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 4
-[HLS] BULLS (IN-ARENA FHD)
-[HLS] HEAT (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
@@ -402,30 +217,59 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 22/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 14
-[DRM] NFL GAMEPASS FHD
-[DRM] TSN SPORTS FHD
-[DRM] TSN 3 SPORTS FHD
-[DRM] TSN 4 SPORTS FHD
-[DRM] TSN 5 SPORTS FHD
-[DRM] SKY TOP EVENT
-[HLS] MAIN EVENT FHD
-[HLS] ESPNMNF HD
-[HLS] ESPN2 SPORTS HD
-[HLS] NFL+ SPORTS HD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
 [INFO] Time: 01:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=49
-[SUMMARY] Streams=184
+[INFO] Event: T20 International
+[INFO] Date: 22/12/2026
+[INFO] Time: 20:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Big Bash League
+[INFO] Date: 23/12/2026
+[INFO] Time: 15:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: ICC Women's Championship
+[INFO] Date: 22/12/2026
+[INFO] Time: 19:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 23/12/2026
+[INFO] Time: 03:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: League One
+[INFO] Date: 23/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 23/12/2026
+[INFO] Time: 01:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: One Day International Women
+[INFO] Date: 23/12/2026
+[INFO] Time: 05:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Supercoppa Italiana
+[INFO] Date: 23/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=36
+[SUMMARY] Streams=93
