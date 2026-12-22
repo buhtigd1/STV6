@@ -72,12 +72,13 @@
 [HLS] CRFY Stream
 
 [INFO] Event: Indian Super League
-[INFO] Date: 22/12/2026
+[INFO] Date: 24/12/2026
 [INFO] Time: 18:30
-[INFO] Streams Found: 3
+[INFO] Streams Found: 4
+[DRM] SonyLiv - FHD
 [HLS] SonyLiv (ENG)
 [HLS] SonyLiv (HIN)
-[HLS] SD SERVER
+[HLS] SonyLiv (BEN)
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 25/12/2026
@@ -98,22 +99,6 @@
 [HLS] EUROSPORT HD
 [HLS] TAPMAD FHD
 [HLS] SD SERVER
-
-[INFO] Event: Big Bash League
-[INFO] Date: 22/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 11
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] SKY CRICKET FHD
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] TAPMAD FHD
-[HLS] SandBrix HD
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TAPMAD FHD
-[HLS] LOW QUALITY
 
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 23/12/2026
@@ -226,8 +211,16 @@
 [INFO] Event: T20 International
 [INFO] Date: 22/12/2026
 [INFO] Time: 20:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[DRM] TNT FHD
+[HLS] TAPMAD FHD
+[DRM] HOTSTAR HIN (IND)
+[DRM] HOTSTAR ENG (IND)
+[DRM] HOTSTAR TEL (IND)
+[DRM] HOTSTAR TAM (IND)
+[DRM] HOTSTAR KAN (IND)
 
 [INFO] Event: Big Bash League
 [INFO] Date: 23/12/2026
@@ -238,8 +231,11 @@
 [INFO] Event: ICC Women's Championship
 [INFO] Date: 22/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] A SPORTS HD
+[HLS] HOTSTAR (IND)
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 23/12/2026
@@ -271,5 +267,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=36
-[SUMMARY] Streams=93
+[SUMMARY] Events=35
+[SUMMARY] Streams=94
