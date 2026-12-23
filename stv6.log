@@ -109,80 +109,116 @@
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORTS MIX
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] Cricfy NHL HD
+[HLS] Cricfy Live
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 09:40
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 09:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] PREMIER SPORTS FHD
+[HLS] SERVER 1 HD
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] Cricfy NHL HD
+[HLS] Cricfy Live
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy NHL HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] TSN SPORTS FHD
+[DRM] NBC SPORTS FHD
+[DRM] SKY TOP EVENT
+[HLS] PISTONS (IN-ARENA FHD)
+[HLS] THUNDER (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 23/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] WIZARDS (IN-ARENA FHD)
+[HLS] RAPTORS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 23/12/2026
@@ -201,8 +237,11 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
 [INFO] Time: 08:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] TSN SPORTS FHD
+[DRM] TSN 5 SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
@@ -297,4 +336,4 @@
 [HLS] SD SERVER
 
 [SUMMARY] Events=38
-[SUMMARY] Streams=108
+[SUMMARY] Streams=147
