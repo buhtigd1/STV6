@@ -193,8 +193,10 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
@@ -205,22 +207,10 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 23/12/2026
 [INFO] Time: 01:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: T20 International
-[INFO] Date: 22/12/2026
-[INFO] Time: 20:30
-[INFO] Streams Found: 9
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[DRM] TNT FHD
-[HLS] TAPMAD FHD
-[DRM] HOTSTAR HIN (IND)
-[DRM] HOTSTAR ENG (IND)
-[DRM] HOTSTAR TEL (IND)
-[DRM] HOTSTAR TAM (IND)
-[DRM] HOTSTAR KAN (IND)
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
 
 [INFO] Event: Big Bash League
 [INFO] Date: 23/12/2026
@@ -228,44 +218,83 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: ICC Women's Championship
-[INFO] Date: 22/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 4
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] A SPORTS HD
-[HLS] HOTSTAR (IND)
-
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 23/12/2026
 [INFO] Time: 03:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] BN SPORTS FHD
+[DRM] SportDigital Fussball
+[DRM] BN SPORTS 3 FHD
 
 [INFO] Event: League One
 [INFO] Date: 23/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 23/12/2026
 [INFO] Time: 01:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: One Day International Women
 [INFO] Date: 23/12/2026
 [INFO] Time: 05:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] TNT FHD
 
 [INFO] Event: Supercoppa Italiana
 [INFO] Date: 23/12/2026
 [INFO] Time: 03:00
+[INFO] Streams Found: 10
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] DZ SPORTS FHD
+[DRM] FUBO SPORTS ALT
+[DRM] D SPORTS FHD
+[DRM] ITALIA1 SPORTS FHD
+[DRM] SPORT1 CZ FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
+
+[INFO] Event: Euroleague
+[INFO] Date: 23/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
+
+[INFO] Event: Euroleague
+[INFO] Date: 23/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 2
+[DRM] Yahho SPORTS FHD
+[HLS] SD SERVER
+
+[INFO] Event: Euroleague
+[INFO] Date: 23/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
+
+[INFO] Event: T20 International
+[INFO] Date: 24/12/2026
+[INFO] Time: 20:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=35
-[SUMMARY] Streams=94
+[INFO] Event: Football League Trophy
+[INFO] Date: 23/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
+
+[SUMMARY] Events=38
+[SUMMARY] Streams=108
