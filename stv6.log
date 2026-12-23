@@ -92,8 +92,8 @@
 [HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 23/12/2026
-[INFO] Time: 19:30
+[INFO] Date: 24/12/2026
+[INFO] Time: 12:00
 [INFO] Streams Found: 5
 [HLS] T SPORTS - AQ
 [HLS] T SPORTS HD
@@ -107,32 +107,11 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Saudi Super Cup
-[INFO] Date: 23/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 8
-[DRM] FOX SPORTS FHD
-[DRM] DZ SPORTS DE
-[DRM] FOX DEPORTES
-[DRM] SportDigital Fussball
-[HLS] Cricfy Live
-[HLS] TAHMANYAH HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
 [INFO] Event: Big Bash League
 [INFO] Date: 24/12/2026
 [INFO] Time: 15:15
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: Türkiye Kupası
-[INFO] Date: 23/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 3
-[DRM] SportDigital Fussball
-[HLS] Cricfy Live
-[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -152,14 +131,6 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Euroleague
-[INFO] Date: 23/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 3
-[DRM] YAHOO SPORTS FHD
-[HLS] Cricfy Live
-[HLS] SD SERVER
-
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:00
@@ -169,8 +140,9 @@
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -181,8 +153,9 @@
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
 [INFO] Time: 02:05
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -193,8 +166,9 @@
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -217,8 +191,9 @@
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] YAHOO SPORTS FHD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -265,8 +240,10 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
@@ -280,5 +257,11 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=37
-[SUMMARY] Streams=97
+[INFO] Event: Big Bash League
+[INFO] Date: 24/12/2026
+[INFO] Time: 15:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=35
+[SUMMARY] Streams=90
