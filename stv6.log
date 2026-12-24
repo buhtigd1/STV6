@@ -54,7 +54,7 @@
 [HLS] Low
 
 [INFO] Event: AEW Dynamite
-[INFO] Date: 24/12/2026
+[INFO] Date: 31/12/2026
 [INFO] Time: 07:00
 [INFO] Streams Found: 4
 [HLS] HD Server
@@ -94,8 +94,7 @@
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 24/12/2026
 [INFO] Time: 12:00
-[INFO] Streams Found: 5
-[HLS] T SPORTS - AQ
+[INFO] Streams Found: 4
 [HLS] T SPORTS HD
 [HLS] T SPORTS FHD
 [HLS] FANCODE [IND]
@@ -110,212 +109,183 @@
 [INFO] Event: Big Bash League
 [INFO] Date: 24/12/2026
 [INFO] Time: 15:15
+[INFO] Streams Found: 8
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] SKY CRICKET FHD
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] TAPMAD FHD
+[HLS] SandBrix HD
+[HLS] SD SERVER
+
+[INFO] Event: Trans-Tasman Trophy
+[INFO] Date: 26/12/2026
+[INFO] Time: 06:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 5
-[HLS] BUCKS (IN-ARENA FHD)
-[HLS] TIMBERWOLVES (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 10:00
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 6
-[HLS] NETS (IN-ARENA FHD)
-[HLS] SPURS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] CAVALIERS (IN-ARENA FHD)
-[HLS] WIZARDS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: Euroleague
-[INFO] Date: 24/12/2026
+[INFO] Event: Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 26/12/2026
+[INFO] Time: 19:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 19:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 19:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 23:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 21:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 28/12/2026
 [INFO] Time: 02:00
-[INFO] Streams Found: 2
-[HLS] Cricfy Live
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 5
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-[HLS] PELICANS (IN-ARENA FHD)
-[HLS] THUNDER (IN-ARENA FHD)
-
-[INFO] Event: Euroleague
-[INFO] Date: 24/12/2026
-[INFO] Time: 02:05
-[INFO] Streams Found: 2
-[HLS] Cricfy Live
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 10:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Euroleague
-[INFO] Date: 24/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 2
-[HLS] Cricfy Live
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 10:30
+[INFO] Event: Scottish Premiership
+[INFO] Date: 27/12/2026
+[INFO] Time: 00:45
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] HORNETS (IN-ARENA FHD)
-[HLS] MAGIC (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 7
-[DRM] TSN SPORTS FHD
-[DRM] TSN 4 SPORTS FHD
-[HLS] RAPTORS (IN-ARENA FHD)
-[HLS] GRIZZLIES (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: Euroleague
-[INFO] Date: 24/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 2
-[DRM] YAHOO SPORTS FHD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] HAWKS (IN-ARENA FHD)
-[HLS] PISTONS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 6
-[HLS] BULLS (IN-ARENA FHD)
-[HLS] HEAT (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] SERVER 1 HD
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 6
-[HLS] 76ERS (IN-ARENA FHD)
-[HLS] PRIME VIDEO (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 6
-[HLS] KNICKS (IN-ARENA FHD)
-[HLS] JAZZ (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 5
-[HLS] CELTICS (IN-ARENA FHD)
-[HLS] TRAIL BLAZERS (IN-ARENA FHD)
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 24/12/2026
-[INFO] Time: 05:30
-[INFO] Streams Found: 3
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 24/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 3
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 24/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 24/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 2
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-
-[INFO] Event: Big Bash League
-[INFO] Date: 24/12/2026
-[INFO] Time: 15:15
+[INFO] Event: Scottish Premiership
+[INFO] Date: 27/12/2026
+[INFO] Time: 19:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=35
-[SUMMARY] Streams=144
+[INFO] Event: Scottish Premiership
+[INFO] Date: 26/12/2026
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Afghanistan Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 22:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: AFC Champions League Elite
+[INFO] Date: 27/12/2026
+[INFO] Time: 23:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=39
+[SUMMARY] Streams=94
