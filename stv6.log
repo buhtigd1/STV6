@@ -116,8 +116,12 @@
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] BUCKS (IN-ARENA FHD)
+[HLS] TIMBERWOLVES (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
@@ -128,14 +132,23 @@
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] NETS (IN-ARENA FHD)
+[HLS] SPURS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] CAVALIERS (IN-ARENA FHD)
+[HLS] WIZARDS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
@@ -147,8 +160,12 @@
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
+[HLS] PELICANS (IN-ARENA FHD)
+[HLS] THUNDER (IN-ARENA FHD)
 
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
@@ -179,14 +196,24 @@
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HORNETS (IN-ARENA FHD)
+[HLS] MAGIC (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] TSN SPORTS FHD
+[DRM] TSN 4 SPORTS FHD
+[HLS] RAPTORS (IN-ARENA FHD)
+[HLS] GRIZZLIES (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: Euroleague
 [INFO] Date: 24/12/2026
@@ -198,44 +225,69 @@
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HAWKS (IN-ARENA FHD)
+[HLS] PISTONS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] BULLS (IN-ARENA FHD)
+[HLS] HEAT (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 09:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] 76ERS (IN-ARENA FHD)
+[HLS] PRIME VIDEO (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] KNICKS (IN-ARENA FHD)
+[HLS] JAZZ (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] CELTICS (IN-ARENA FHD)
+[HLS] TRAIL BLAZERS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
 [INFO] Time: 05:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
@@ -248,14 +300,16 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 24/12/2026
 [INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
 
 [INFO] Event: Big Bash League
 [INFO] Date: 24/12/2026
@@ -264,4 +318,4 @@
 [HLS] Link 1
 
 [SUMMARY] Events=35
-[SUMMARY] Streams=90
+[SUMMARY] Streams=144
