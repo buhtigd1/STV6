@@ -92,7 +92,7 @@
 [HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 24/12/2026
+[INFO] Date: 25/12/2026
 [INFO] Time: 19:00
 [INFO] Streams Found: 6
 [HLS] T SPORTS HD
@@ -101,20 +101,6 @@
 [HLS] FANCODE [IND]
 [HLS] T SPORTS BDIX
 [HLS] T SPORTS HD (Fast)
-
-[INFO] Event: T20 International
-[INFO] Date: 24/12/2026
-[INFO] Time: 20:30
-[INFO] Streams Found: 9
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[DRM] TNT FHD
-[HLS] TAPMAD FHD
-[DRM] HOTSTAR HIN (IND)
-[DRM] HOTSTAR ENG (IND)
-[DRM] HOTSTAR TEL (IND)
-[DRM] HOTSTAR TAM (IND)
-[DRM] HOTSTAR KAN (IND)
 
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 26/12/2026
@@ -287,34 +273,17 @@
 [INFO] Event: Türkiye Kupası
 [INFO] Date: 25/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Türkiye Kupası
-[INFO] Date: 24/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Türkiye Kupası
-[INFO] Date: 24/12/2026
-[INFO] Time: 21:00
 [INFO] Streams Found: 2
 [HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Türkiye Kupası
-[INFO] Date: 24/12/2026
-[INFO] Time: 19:00
-[INFO] Streams Found: 2
-[HLS] Cricfy Live
 [HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 25/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 25/12/2026
@@ -358,5 +327,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=50
-[SUMMARY] Streams=110
+[SUMMARY] Events=46
+[SUMMARY] Streams=99
