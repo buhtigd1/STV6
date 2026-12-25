@@ -94,11 +94,10 @@
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 25/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 6
+[INFO] Streams Found: 5
 [HLS] T SPORTS HD
 [HLS] T SPORTS - AQ
 [HLS] T SPORTS FHD
-[HLS] FANCODE [IND]
 [HLS] T SPORTS BDIX
 [HLS] T SPORTS HD (Fast)
 
@@ -312,5 +311,23 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=44
-[SUMMARY] Streams=94
+[INFO] Event: NFL
+[INFO] Date: 26/12/2026
+[INFO] Time: 08:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 26/12/2026
+[INFO] Time: 04:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 26/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=47
+[SUMMARY] Streams=96
