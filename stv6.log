@@ -288,8 +288,10 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 25/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NFL
 [INFO] Date: 25/12/2026
@@ -328,4 +330,4 @@
 [HLS] Link 1
 
 [SUMMARY] Events=46
-[SUMMARY] Streams=99
+[SUMMARY] Streams=101
