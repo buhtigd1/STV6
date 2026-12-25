@@ -270,35 +270,6 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Türkiye Kupası
-[INFO] Date: 25/12/2026
-[INFO] Time: 00:30
-[INFO] Streams Found: 2
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 25/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 3
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 25/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 3
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NFL
-[INFO] Date: 25/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: NBA
 [INFO] Date: 26/12/2026
 [INFO] Time: 02:30
@@ -329,5 +300,17 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=46
-[SUMMARY] Streams=101
+[INFO] Event: Big Bash League
+[INFO] Date: 26/12/2026
+[INFO] Time: 17:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Big Bash League
+[INFO] Date: 26/12/2026
+[INFO] Time: 14:05
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=44
+[SUMMARY] Streams=94
