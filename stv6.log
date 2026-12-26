@@ -32,7 +32,7 @@
 [TOKEN_API] DAZN ESPANOL [FHD] (embed)
 
 [INFO] Event: WWE Friday Night SmackDown
-[INFO] Date: 26/12/2026
+[INFO] Date: 02/01/2027
 [INFO] Time: 07:00
 [INFO] Streams Found: 7
 [DRM] USA TV (US VPN)
@@ -82,12 +82,11 @@
 [INFO] Event: Basil D'Oliveira Trophy
 [INFO] Date: 26/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 7
+[INFO] Streams Found: 6
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
 [DRM] FANCODE FHD
 [HLS] SKY CRICKET FHD
-[HLS] EUROSPORT HD
 [HLS] TAPMAD FHD
 [HLS] SD SERVER
 
@@ -102,7 +101,7 @@
 [HLS] T SPORTS HD (Fast)
 
 [INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 26/12/2026
+[INFO] Date: 27/12/2026
 [INFO] Time: 06:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
@@ -276,56 +275,36 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 26/12/2026
-[INFO] Time: 10:30
-[INFO] Streams Found: 5
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-[HLS] NBA ABC SPORTS
-
-[INFO] Event: NBA
-[INFO] Date: 26/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 5
-[HLS] NBA ABC SPORTS
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
 [INFO] Event: Big Bash League
 [INFO] Date: 26/12/2026
 [INFO] Time: 17:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 10
+[DRM] WILLOW - FHD
+[DRM] FANCODE - AQ
+[HLS] AUSTRALIA TV FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] SANDBRIX - HD
+[HLS] TAPMAD FHD
+[HLS] EUROSPORT HD
+[HLS] SD SERVER
 
 [INFO] Event: Big Bash League
 [INFO] Date: 26/12/2026
 [INFO] Time: 14:05
+[INFO] Streams Found: 5
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] TAPMAD FHD
+
+[INFO] Event: Twenty20 International Women
+[INFO] Date: 26/12/2026
+[INFO] Time: 23:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 26/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 14
-[DRM] FOX NFL FHD
-[DRM] FOX NFL (Multi-Audio)
-[DRM] TSN SPORTS FHD
-[DRM] FOX STATION FHD
-[DRM] TSN 3 SPORTS FHD
-[DRM] TSN 4 SPORTS FHD
-[DRM] FOX DEPORTES
-[DRM] SporTV BR FHD
-[HLS] NFL LIVE HD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SERVER 3 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[SUMMARY] Events=42
-[SUMMARY] Streams=119
+[SUMMARY] Events=40
+[SUMMARY] Streams=108
