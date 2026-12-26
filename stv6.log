@@ -1,3 +1,20 @@
+[INFO] Event: Premier League
+[INFO] Date: 27/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 12
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] NBC SPORTS FHD
+[DRM] SKY SPORTS EPL
+[DRM] SKY TOP EVENT
+[DRM] FUBO SPORTS ALT
+[HLS] MyCO TV - FHD
+[HLS] NBC SPORTS HD
+[HLS] BN ARABIC HD
+[HLS] BN ARABIC SD
+[HLS] HD SERVER
+[HLS] SD SERVER
+
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
 [INFO] Time: 16:00
@@ -80,7 +97,7 @@
 [HLS] Server 3
 
 [INFO] Event: Basil D'Oliveira Trophy
-[INFO] Date: 26/12/2026
+[INFO] Date: 27/12/2026
 [INFO] Time: 15:00
 [INFO] Streams Found: 6
 [DRM] WILLOW FHD
@@ -91,7 +108,7 @@
 [HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 26/12/2026
+[INFO] Date: 28/12/2026
 [INFO] Time: 13:30
 [INFO] Streams Found: 5
 [HLS] T SPORTS HD
@@ -113,141 +130,20 @@
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
 
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
 [INFO] Time: 00:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 26/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 7
-[DRM] FUBO SPORTS FHD
-[DRM] TNT FHD
-[DRM] SKY SPORT PL DE
-[HLS] SKY SPORTS FHD
-[HLS] USA NETWORK HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 5
-[DRM] FUBO SPORTS FHD
+[INFO] Streams Found: 12
 [DRM] PEACOCK TV FHD
-[HLS] Cricfy TV+ HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 6
 [DRM] FUBO SPORTS FHD
-[DRM] PEACOCK TV FHD
+[DRM] NBC SPORTS FHD
 [DRM] SKY SPORT PL FHD
-[HLS] Cricfy TV+ HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 5
-[DRM] FUBO SPORTS FHD
-[DRM] PEACOCK TV FHD
-[HLS] Viaplay TV HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 5
-[DRM] DZ SPORTS FHD
-[DRM] PARAMOUNT+ FHD
-[DRM] BN ENG FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 4
-[DRM] PARAMOUNT+ FHD
-[HLS] HD SERVER
-[HLS] SD SERVER
-[DRM] TESTING FHD
-
-[INFO] Event: Premier League
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 4
-[DRM] FUBO SPORTS FHD
-[HLS] Cricfy TV+ HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 19:30
-[INFO] Streams Found: 3
-[DRM] PARAMOUNT+ FHD
+[DRM] SKY TOP EVENT
+[HLS] SKY SPORTS EPL
+[HLS] PEACOCK TV HD
+[HLS] SKY SPORTS HD
+[HLS] BN Arabic HD
+[HLS] Arabia HD
 [HLS] HD SERVER
 [HLS] SD SERVER
 
@@ -257,29 +153,9 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
 [INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Championship
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 27/12/2026
-[INFO] Time: 03:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
@@ -292,21 +168,18 @@
 [INFO] Event: Scottish Premiership
 [INFO] Date: 27/12/2026
 [INFO] Time: 00:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PARAMOUNT+ FHD
+[DRM] PREMIER SPORTS FHD
+[DRM] BN ENG FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Scottish Premiership
 [INFO] Date: 27/12/2026
 [INFO] Time: 19:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: Scottish Premiership
-[INFO] Date: 26/12/2026
-[INFO] Time: 22:00
-[INFO] Streams Found: 2
-[HLS] HD SERVER
-[HLS] SD SERVER
 
 [INFO] Event: Afghanistan Premier League
 [INFO] Date: 27/12/2026
@@ -320,20 +193,280 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Big Bash League
-[INFO] Date: 26/12/2026
-[INFO] Time: 17:15
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 08:00
 [INFO] Streams Found: 1
-[DRM] PARAMOUNT+ FHD
+[HLS] Link 1
 
-[INFO] Event: Twenty20 International Women
-[INFO] Date: 26/12/2026
-[INFO] Time: 23:00
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 03:30
 [INFO] Streams Found: 4
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] HOTSTAR HIN (IND)
-[HLS] HOTSTAR ENG (IND)
+[DRM] SKY SPORTS MIX
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
-[SUMMARY] Events=39
-[SUMMARY] Streams=142
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 08:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 10:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 6
+[HLS] TRAIL BLAZERS (IN-ARENA FHD)
+[HLS] WIZARDS (IN-ARENA FHD)
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 03:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 28/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 27/12/2026
+[INFO] Time: 05:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 04:25
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 04:05
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 27/12/2026
+[INFO] Time: 05:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 27/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 27/12/2026
+[INFO] Time: 03:30
+[INFO] Streams Found: 3
+[DRM] TSN SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
+
+[INFO] Event: NFL
+[INFO] Date: 27/12/2026
+[INFO] Time: 04:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 27/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 08:20
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NFL
+[INFO] Date: 28/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 10:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 27/12/2026
+[INFO] Time: 06:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=63
+[SUMMARY] Streams=155
