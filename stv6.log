@@ -116,20 +116,26 @@
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
@@ -140,74 +146,110 @@
 [INFO] Event: Premier League
 [INFO] Date: 26/12/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] FUBO SPORTS FHD
+[DRM] TNT FHD
+[DRM] SKY SPORT PL DE
+[HLS] SKY SPORTS FHD
+[HLS] USA NETWORK HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK TV FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK TV FHD
+[DRM] SKY SPORT PL FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK TV FHD
+[HLS] Viaplay TV HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] DZ SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] BN ENG FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] PARAMOUNT+ FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
+[DRM] TESTING FHD
 
 [INFO] Event: Premier League
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] FUBO SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
@@ -218,8 +260,9 @@
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
@@ -230,8 +273,9 @@
 [INFO] Event: Championship
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
@@ -260,8 +304,9 @@
 [INFO] Event: Scottish Premiership
 [INFO] Date: 26/12/2026
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Afghanistan Premier League
 [INFO] Date: 27/12/2026
@@ -278,33 +323,17 @@
 [INFO] Event: Big Bash League
 [INFO] Date: 26/12/2026
 [INFO] Time: 17:15
-[INFO] Streams Found: 10
-[DRM] WILLOW - FHD
-[DRM] FANCODE - AQ
-[HLS] AUSTRALIA TV FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] SANDBRIX - HD
-[HLS] TAPMAD FHD
-[HLS] EUROSPORT HD
-[HLS] SD SERVER
-
-[INFO] Event: Big Bash League
-[INFO] Date: 26/12/2026
-[INFO] Time: 14:05
-[INFO] Streams Found: 5
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] TAPMAD FHD
+[INFO] Streams Found: 1
+[DRM] PARAMOUNT+ FHD
 
 [INFO] Event: Twenty20 International Women
 [INFO] Date: 26/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] HOTSTAR HIN (IND)
+[HLS] HOTSTAR ENG (IND)
 
-[SUMMARY] Events=40
-[SUMMARY] Streams=108
+[SUMMARY] Events=39
+[SUMMARY] Streams=142
