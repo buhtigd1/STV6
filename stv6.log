@@ -65,11 +65,7 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 03/01/2027
 [INFO] Time: 18:30
-[INFO] Streams Found: 4
-[DRM] SonyLiv - FHD
-[HLS] SonyLiv (ENG)
-[HLS] SonyLiv (HIN)
-[HLS] SonyLiv (BEN)
+[INFO] Streams Found: 0
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 01/01/2027
@@ -80,7 +76,7 @@
 [HLS] Server 3
 
 [INFO] Event: Basil D'Oliveira Trophy
-[INFO] Date: 27/12/2026
+[INFO] Date: 28/12/2026
 [INFO] Time: 15:00
 [INFO] Streams Found: 6
 [DRM] WILLOW FHD
@@ -88,7 +84,7 @@
 [DRM] FANCODE FHD
 [HLS] A SPORTS HD
 [HLS] TAPMAD FHD
-[HLS] SD SERVER
+[HLS] LOW QUALITY
 
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 28/12/2026
@@ -105,26 +101,41 @@
 [INFO] Time: 06:30
 [INFO] Streams Found: 9
 [DRM] WILLOW FHD
-[DRM] TNT FHD
+[DRM] TNT SPORTS FHD
 [DRM] FANCODE FHD
 [DRM] WILLOW ALT
 [HLS] TAPMAD - FHD
 [HLS] AUSTRALIA TV
 [HLS] TEN SPORTS HD
 [HLS] PTV SPORTS HD
-[HLS] SD SERVER
+[HLS] LOW QUALITY
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
 [INFO] Time: 23:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS EPL
+[DRM] USA TV FHD
+[DRM] SKY TOP EVENT
+[HLS] USA NETWORK HD
+[HLS] BN ARABIC HD
+[HLS] BN ARABIC SD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
 [INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS EPL
+[DRM] SKY TOP EVENT
+[HLS] USA NETWORK HD
+[HLS] MYCO BD FHD
+[HLS] BN ARABIC HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 28/12/2026
@@ -135,20 +146,22 @@
 [INFO] Event: Scottish Premiership
 [INFO] Date: 27/12/2026
 [INFO] Time: 19:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Afghanistan Premier League
-[INFO] Date: 27/12/2026
-[INFO] Time: 22:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PARAMOUNT+ FHD
+[DRM] beIN ENGLISH FHD
+[DRM] SportDigital Fussball
+[HLS] HD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: AFC Champions League Elite
 [INFO] Date: 27/12/2026
 [INFO] Time: 23:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] AFC TV FHD
+[HLS] SPORTDIGITAL+ 1 HD
+[HLS] CANAL11 SPORTS HD
+[HLS] TAPMAD - FHD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -243,8 +256,14 @@
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
 [INFO] Time: 04:25
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] TSN SPORTS FHD
+[DRM] SporTV BR FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] SERVER 4 HD
+[HLS] LOW QUALITY
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -267,8 +286,16 @@
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
 [INFO] Time: 08:20
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] NFL GAMEPASS FHD
+[DRM] TSN SPORTS FHD
+[DRM] ESPN DEPORTES FHD
+[HLS] Cricfy NFL HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] FHD QUALITY
+[HLS] LOW QUALITY
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -279,17 +306,19 @@
 [INFO] Event: T20 International
 [INFO] Date: 27/12/2026
 [INFO] Time: 20:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[DRM] TNT FHD
+[HLS] TAPMAD FHD
+[DRM] HOTSTAR HIN (IND)
+[DRM] HOTSTAR ENG (IND)
+[DRM] HOTSTAR TEL (IND)
+[DRM] HOTSTAR TAM (IND)
+[DRM] HOTSTAR KAN (IND)
 
 [INFO] Event: Big Bash League
 [INFO] Date: 28/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Big Bash League
-[INFO] Date: 27/12/2026
 [INFO] Time: 15:15
 [INFO] Streams Found: 7
 [DRM] WILLOW FHD
@@ -298,7 +327,7 @@
 [HLS] PTV SPORTS HD
 [HLS] EUROSPORT HD
 [HLS] TAPMAD FHD
-[HLS] SD SERVER
+[HLS] LOW QUALITY
 
-[SUMMARY] Events=40
-[SUMMARY] Streams=102
+[SUMMARY] Events=38
+[SUMMARY] Streams=141
