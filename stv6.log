@@ -247,8 +247,10 @@
 [INFO] Event: NBA
 [INFO] Date: 27/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -318,8 +320,10 @@
 [INFO] Event: NBA
 [INFO] Date: 27/12/2026
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -360,8 +364,9 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 27/12/2026
 [INFO] Time: 05:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -386,8 +391,14 @@
 [INFO] Event: NFL
 [INFO] Date: 27/12/2026
 [INFO] Time: 04:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] TSN SPORTS FHD
+[DRM] SporTV BR FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] SERVER 4 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 27/12/2026
@@ -465,8 +476,12 @@
 [INFO] Event: NHL
 [INFO] Date: 27/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [SUMMARY] Events=63
-[SUMMARY] Streams=155
+[SUMMARY] Streams=170
