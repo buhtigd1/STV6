@@ -78,13 +78,8 @@
 [INFO] Event: Basil D'Oliveira Trophy
 [INFO] Date: 28/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 6
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[DRM] FANCODE FHD
-[HLS] A SPORTS HD
-[HLS] TAPMAD FHD
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
+[HLS] Link 1
 
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 28/12/2026
@@ -109,260 +104,191 @@
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
 
-[INFO] Event: Premier League
-[INFO] Date: 27/12/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 10
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS EPL
-[DRM] USA TV FHD
-[DRM] SKY TOP EVENT
-[HLS] USA NETWORK HD
-[HLS] MYCO BD - FHD
-[HLS] BN ARABIC HD
-[HLS] BN ARABIC SD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 28/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 11
-[DRM] PEACOCK TV FHD
-[DRM] NBC SPORTS FHD
-[DRM] FUBO SPORTS HD
-[DRM] SKY SPORTS EPL
-[DRM] SKY TOP EVENT
-[HLS] SKY SPORTS EPL
-[DRM] FUBO SPORTS ALT
-[HLS] FUBO SPORTS HD
-[HLS] BN ARABIC HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: AFC Champions League Elite
-[INFO] Date: 27/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 5
-[DRM] AFC TV FHD
-[HLS] SPORTDIGITAL+ 1 HD
-[HLS] CANAL11 SPORTS HD
-[HLS] TAPMAD - FHD
-[HLS] SD SERVER
-
 [INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] HAWKS CAM. FHD
-[HLS] SPURS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 09:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 5
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-[HLS] TRAIL BLAZERS CAM. FHD
-[HLS] PISTONS CAM. FHD
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 08:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[HLS] MAGIC CAM. FHD
-[HLS] BUCKS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[HLS] CAVALIERS CAM. FHD
-[HLS] WIZARDS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[HLS] HEAT CAM. FHD
-[HLS] HORNET CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[HLS] JAZZ CAM. FHD
-[HLS] KINGS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[HLS] NETS CAM. FHD
-[HLS] KNICKS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
-[INFO] Time: 03:30
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 28/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
-[HLS] SERVER 1 HD
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
+[INFO] Event: NBA
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 29/12/2026
+[INFO] Time: 10:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Big Bash League
+[INFO] Date: 29/12/2026
+[INFO] Time: 15:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 30/12/2026
+[INFO] Time: 01:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 6
-[DRM] NFL GAMEPASS (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 7
-[DRM] FOX NFL (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[DRM] FOX STATION FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Event: Championship
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 7
-[DRM] NFL GAMEPASS (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[DRM] CBS STATION FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 30/12/2026
+[INFO] Time: 03:45
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 04:25
-[INFO] Streams Found: 5
-[DRM] CBS STATION FHD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SERVER 3 HD
-[HLS] SD SERVER
+[INFO] Event: Premier League
+[INFO] Date: 30/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 04:05
-[INFO] Streams Found: 3
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 6
-[DRM] NFL GAMEPASS (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 7
-[DRM] NFL GAMEPASS (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[DRM] TSN SPORTS FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 08:20
-[INFO] Streams Found: 9
-[DRM] NFL GAMEPASS FHD
-[DRM] TSN SPORTS FHD
-[DRM] ESPN DEPORTES FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SERVER 3 HD
-[HLS] FHD QUALITY
-[HLS] LOW QUALITY
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NFL
-[INFO] Date: 28/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 6
-[DRM] FOX NFL (Multi-Audio)
-[DRM] NFL GAMEPASS FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD [USA]
-[HLS] SERVER 2 HD [USA]
-[HLS] SD SERVER
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Big Bash League
+[INFO] Date: 29/12/2026
+[INFO] Time: 15:15
+[INFO] Streams Found: 1
+[HLS] Link 1
 
 [INFO] Event: Big Bash League
 [INFO] Date: 28/12/2026
 [INFO] Time: 15:15
-[INFO] Streams Found: 7
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] EUROSPORT HD
-[HLS] TAPMAD FHD
-[HLS] LOW QUALITY
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[SUMMARY] Events=35
-[SUMMARY] Streams=191
+[SUMMARY] Events=41
+[SUMMARY] Streams=87
