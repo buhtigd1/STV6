@@ -99,16 +99,15 @@
 [INFO] Event: Trans-Tasman Trophy
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:30
-[INFO] Streams Found: 9
+[INFO] Streams Found: 8
 [DRM] WILLOW FHD
-[DRM] TNT SPORTS FHD
+[DRM] TNT FHD
 [DRM] FANCODE FHD
 [DRM] WILLOW ALT
 [HLS] TAPMAD - FHD
-[HLS] AUSTRALIA TV
 [HLS] TEN SPORTS HD
 [HLS] PTV SPORTS HD
-[HLS] LOW QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 27/12/2026
@@ -154,8 +153,12 @@
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HAWKS CAM. FHD
+[HLS] SPURS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -166,8 +169,12 @@
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
+[HLS] TRAIL BLAZERS CAM. FHD
+[HLS] PISTONS CAM. FHD
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -178,8 +185,12 @@
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] MAGIC CAM. FHD
+[HLS] BUCKS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -190,26 +201,42 @@
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] CAVALIERS CAM. FHD
+[HLS] WIZARDS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HEAT CAM. FHD
+[HLS] HORNET CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] JAZZ CAM. FHD
+[HLS] KINGS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] NETS CAM. FHD
+[HLS] KNICKS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 28/12/2026
@@ -222,7 +249,7 @@
 [INFO] Date: 28/12/2026
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SERVER 1 HD
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -262,14 +289,12 @@
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
 [INFO] Time: 04:25
-[INFO] Streams Found: 7
-[DRM] TSN SPORTS FHD
-[DRM] SporTV BR FHD
+[INFO] Streams Found: 5
+[DRM] CBS STATION FHD
 [HLS] SERVER 1 HD
 [HLS] SERVER 2 HD
 [HLS] SERVER 3 HD
-[HLS] SERVER 4 HD
-[HLS] LOW QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NFL
 [INFO] Date: 28/12/2026
@@ -340,4 +365,4 @@
 [HLS] LOW QUALITY
 
 [SUMMARY] Events=35
-[SUMMARY] Streams=166
+[SUMMARY] Streams=191
