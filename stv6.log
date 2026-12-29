@@ -1,3 +1,34 @@
+[INFO] Event: Premier League
+[INFO] Date: 30/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 11
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] USA TV FHD
+[DRM] SKY TOP EVENT
+[DRM] FUBO SPORTS ALT
+[HLS] USA NETWORK HD
+[HLS] SKY SPORTS EPL
+[HLS] Cricfy Live
+[HLS] BN ARABIC HD
+[HLS] HD SERVER
+[HLS] SD SERVER
+
+[INFO] Event: Premier League
+[INFO] Date: 30/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 10
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] SKY SPORTS MIX
+[HLS] PEACOCK TV HD
+[HLS] Cricfy Live
+[HLS] BN ARABIC HD
+[HLS] BN ARABIC SD
+[HLS] HD SERVER
+[HLS] SD SERVER
+
 [INFO] Event: MotoGP
 [INFO] Date: 10/02/2027
 [INFO] Time: 16:00
@@ -65,8 +96,7 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 03/01/2027
 [INFO] Time: 18:30
-[INFO] Streams Found: 1
-[HLS] Unknown
+[INFO] Streams Found: 0
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 01/01/2027
@@ -88,13 +118,13 @@
 [HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 29/12/2026
-[INFO] Time: 13:30
+[INFO] Date: 30/12/2026
+[INFO] Time: 19:00
 [INFO] Streams Found: 5
 [HLS] T SPORTS BDIX
 [HLS] T SPORTS HD
 [HLS] T SPORTS FHD
-[HLS] T SPORTS - AQ
+[HLS] T SPORTS
 [HLS] T SPORTS Fast
 
 [INFO] Event: Trans-Tasman Trophy
@@ -113,146 +143,396 @@
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 03:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PARAMOUNT+ FHD
+[DRM] BN ENG FHD
+[DRM] CBS SPORTS FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[HLS] PEACOCK TV HD
+[HLS] Cricfy Live
+[HLS] BN ARABIC HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 30/12/2026
 [INFO] Time: 01:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] Cricfy Live
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Premier League
-[INFO] Date: 30/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] Cricfy Live
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] PARAMOUNT+ FHD
+[HLS] HD SERVER
+[HLS] SD SERVER
+[HLS] Cricfy TV+ HD
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] DZ SPORTS FHD
+[DRM] PARAMOUNT+ FHD
+[DRM] BN ENG FHD
+[DRM] PARAMOUNT+ ALT
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
 [INFO] Time: 02:45
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] PARAMOUNT+ FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Liga Portugal Betclic
 [INFO] Date: 30/12/2026
 [INFO] Time: 03:45
+[INFO] Streams Found: 6
+[DRM] BN SPORTS FHD
+[DRM] BN ES FHD
+[DRM] D SPORTS FHD
+[DRM] SportDigital Fussball
+[DRM] BN SPORTS 3 FHD
+[HLS] SD SERVER
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 03:15
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Premier League
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
 [INFO] Date: 30/12/2026
-[INFO] Time: 03:15
+[INFO] Time: 10:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
+[INFO] Time: 07:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 03:15
+[INFO] Time: 07:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 10:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
+[INFO] Time: 09:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 03:15
+[INFO] Time: 08:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 10:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
+[INFO] Time: 09:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NBA
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
+[INFO] Time: 10:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Premier League
+[INFO] Event: NHL
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
+[INFO] Time: 10:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=34
-[SUMMARY] Streams=86
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 31/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 31/12/2026
+[INFO] Time: 04:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 31/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 31/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 10:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 09:40
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 30/12/2026
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 31/12/2026
+[INFO] Time: 03:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 31/12/2026
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 30/12/2026
+[INFO] Time: 23:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 30/12/2026
+[INFO] Time: 05:30
+[INFO] Streams Found: 3
+[DRM] ESPN DEPORTES FHD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
+
+[INFO] Event: NCAA Division FBS
+[INFO] Date: 30/12/2026
+[INFO] Time: 09:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=70
+[SUMMARY] Streams=186
