@@ -76,13 +76,18 @@
 [HLS] Server 3
 
 [INFO] Event: Basil D'Oliveira Trophy
-[INFO] Date: 28/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 15:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[DRM] FANCODE FHD
+[HLS] A SPORTS HD
+[HLS] TAPMAD FHD
+[HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 28/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 13:30
 [INFO] Streams Found: 5
 [HLS] T SPORTS HD
@@ -92,7 +97,7 @@
 [HLS] T SPORTS HD (Fast)
 
 [INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 28/12/2026
+[INFO] Date: 29/12/2026
 [INFO] Time: 06:30
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
@@ -284,11 +289,82 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Big Bash League
-[INFO] Date: 28/12/2026
-[INFO] Time: 15:15
+[INFO] Event: NFL
+[INFO] Date: 29/12/2026
+[INFO] Time: 08:15
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=41
-[SUMMARY] Streams=87
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 02:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 09:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NHL
+[INFO] Date: 29/12/2026
+[INFO] Time: 07:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 29/12/2026
+[INFO] Time: 01:00
+[INFO] Streams Found: 4
+[DRM] BN SPORTS FHD
+[DRM] BN ES FHD
+[DRM] SportDigital Fussball
+[DRM] D SPORTS FHD
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 29/12/2026
+[INFO] Time: 01:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Liga Portugal Betclic
+[INFO] Date: 29/12/2026
+[INFO] Time: 03:45
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Globe Soccer Awards 2026
+[INFO] Date: 28/12/2026
+[INFO] Time: 21:30
+[INFO] Streams Found: 3
+[DRM] DAZN Multi Commentary
+[DRM] DAZN SPORTS FHD
+[HLS] LOW QUALITY
+
+[SUMMARY] Events=52
+[SUMMARY] Streams=108
