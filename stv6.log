@@ -44,7 +44,7 @@
 [TOKEN_API] WWW HD (embed)
 
 [INFO] Event: Monday Night Raw
-[INFO] Date: 29/12/2026
+[INFO] Date: 05/01/2027
 [INFO] Time: 07:00
 [INFO] Streams Found: 5
 [HLS] CricFy HD
@@ -90,54 +90,24 @@
 [INFO] Date: 29/12/2026
 [INFO] Time: 13:30
 [INFO] Streams Found: 5
-[HLS] T SPORTS HD
-[HLS] T SPORTS - AQ
-[HLS] T SPORTS FHD
 [HLS] T SPORTS BDIX
-[HLS] T SPORTS HD (Fast)
+[HLS] T SPORTS HD
+[HLS] T SPORTS FHD
+[HLS] T SPORTS - AQ
+[HLS] T SPORTS Fast
 
 [INFO] Event: Trans-Tasman Trophy
-[INFO] Date: 29/12/2026
-[INFO] Time: 06:30
+[INFO] Date: 30/12/2026
+[INFO] Time: 06:00
 [INFO] Streams Found: 8
 [DRM] WILLOW FHD
 [DRM] TNT FHD
 [DRM] FANCODE FHD
 [DRM] WILLOW ALT
-[HLS] TAPMAD - FHD
 [HLS] TEN SPORTS HD
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 29/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 29/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 29/12/2026
-[INFO] Time: 10:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Big Bash League
-[INFO] Date: 29/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[HLS] SD SERVER
 
 [INFO] Event: Championship
 [INFO] Date: 30/12/2026
@@ -286,85 +256,13 @@
 [INFO] Event: Big Bash League
 [INFO] Date: 29/12/2026
 [INFO] Time: 15:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] EUROSPORT HD
+[HLS] TAPMAD FHD
 
-[INFO] Event: NFL
-[INFO] Date: 29/12/2026
-[INFO] Time: 08:15
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 09:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 29/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 29/12/2026
-[INFO] Time: 01:00
-[INFO] Streams Found: 4
-[DRM] BN SPORTS FHD
-[DRM] BN ES FHD
-[DRM] SportDigital Fussball
-[DRM] D SPORTS FHD
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 29/12/2026
-[INFO] Time: 01:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Liga Portugal Betclic
-[INFO] Date: 29/12/2026
-[INFO] Time: 03:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: Globe Soccer Awards 2026
-[INFO] Date: 28/12/2026
-[INFO] Time: 21:30
-[INFO] Streams Found: 3
-[DRM] DAZN Multi Commentary
-[DRM] DAZN SPORTS FHD
-[HLS] LOW QUALITY
-
-[SUMMARY] Events=52
-[SUMMARY] Streams=108
+[SUMMARY] Events=35
+[SUMMARY] Streams=91
