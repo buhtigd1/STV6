@@ -65,7 +65,8 @@
 [INFO] Event: Indian Super League
 [INFO] Date: 03/01/2027
 [INFO] Time: 18:30
-[INFO] Streams Found: 0
+[INFO] Streams Found: 1
+[HLS] Unknown
 
 [INFO] Event: ONE Fighting Championship
 [INFO] Date: 01/01/2027
@@ -76,8 +77,8 @@
 [HLS] Server 3
 
 [INFO] Event: Basil D'Oliveira Trophy
-[INFO] Date: 29/12/2026
-[INFO] Time: 15:00
+[INFO] Date: 03/01/2027
+[INFO] Time: 15:30
 [INFO] Streams Found: 6
 [DRM] WILLOW FHD
 [DRM] WILLOW ALT
@@ -253,16 +254,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Big Bash League
-[INFO] Date: 29/12/2026
-[INFO] Time: 15:15
-[INFO] Streams Found: 6
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] EUROSPORT HD
-[HLS] TAPMAD FHD
-
-[SUMMARY] Events=35
-[SUMMARY] Streams=91
+[SUMMARY] Events=34
+[SUMMARY] Streams=86
