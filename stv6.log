@@ -54,7 +54,7 @@
 [HLS] Low
 
 [INFO] Event: AEW Dynamite
-[INFO] Date: 31/12/2026
+[INFO] Date: 05/01/2027
 [INFO] Time: 07:00
 [INFO] Streams Found: 4
 [HLS] HD Server
@@ -107,196 +107,52 @@
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
 
-[INFO] Event: Premier League
+[INFO] Event: Big Bash League
 [INFO] Date: 31/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 5
-[DRM] PEACOCK TV FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS (DE/EN)
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
+[INFO] Time: 15:15
+[INFO] Streams Found: 6
+[DRM] WILLOW FHD
+[DRM] WILLOW ALT
+[HLS] TEN SPORTS HD
+[HLS] PTV SPORTS HD
+[HLS] EUROSPORT HD
+[HLS] TAPMAD FHD
 
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 03:15
-[INFO] Streams Found: 10
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS (DE/EN)
-[DRM] DZ SPORTS (ES)
-[DRM] FUBO SPORTS ALT
-[HLS] STAN SPORTS FHD
-[HLS] MyCO BD FHD
-[HLS] USA NETWORK HD
-[HLS] BN ARABIC HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 4
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[HLS] Cricfy TV+ HD
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 03:15
-[INFO] Streams Found: 10
-[DRM] PEACOCK TV FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS (DE/EN)
-[DRM] DZ SPORTS (ES)
-[DRM] CAZE TV FHD
-[HLS] STAN SPORTS FHD
-[HLS] MyCO BD FHD
-[HLS] PEACOCK HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 11
-[DRM] PEACOCK TV FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS (DE/EN)
-[DRM] DZ SPORTS (ES)
-[HLS] STAN SPORTS FHD
-[HLS] SKY MAIN EVENT HD
-[HLS] PEACOCK HD
-[HLS] MYCO BD FHD
-[HLS] BN ARABIC HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 7
-[DRM] PEACOCK TV FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORT PL FHD
-[DRM] DZ SPORTS (ES)
-[HLS] FUBO SPORTS HD
-[HLS] MyCO BD FHD
-[HLS] SD SERVER
-
-[INFO] Event: Premier League
-[INFO] Date: 31/12/2026
-[INFO] Time: 02:30
-[INFO] Streams Found: 10
-[DRM] PEACOCK TV FHD
-[DRM] FUBO SPORTS FHD
-[DRM] SKY SPORTS (DE/EN)
-[DRM] DZ SPORTS (ES)
-[HLS] STAN SPORTS FHD
-[HLS] SKY FOOTBALL HD
-[HLS] PEACOCK HD
-[HLS] MYCO BD FHD
-[HLS] BN ARABIC HD
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 31/12/2026
-[INFO] Time: 07:30
+[INFO] Event: Saudi Pro League
+[INFO] Date: 01/01/2027
+[INFO] Time: 00:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
+[INFO] Event: Saudi Pro League
 [INFO] Date: 31/12/2026
-[INFO] Time: 07:00
+[INFO] Time: 20:10
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
+[INFO] Event: Saudi Pro League
 [INFO] Date: 31/12/2026
-[INFO] Time: 09:00
+[INFO] Time: 22:10
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
-[INFO] Date: 31/12/2026
-[INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 31/12/2026
-[INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 31/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 31/12/2026
-[INFO] Time: 10:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 31/12/2026
-[INFO] Time: 09:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 31/12/2026
-[INFO] Time: 04:00
-[INFO] Streams Found: 4
-[DRM] SKY SPORTS MIX
-[DRM] SKY TOP EVENT
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NHL
-[INFO] Date: 31/12/2026
-[INFO] Time: 07:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 31/12/2026
-[INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 31/12/2026
-[INFO] Time: 03:00
-[INFO] Streams Found: 4
-[DRM] TSN SPORTS FHD
-[DRM] ESPN DEPORTES HD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 31/12/2026
-[INFO] Time: 07:30
+[INFO] Event: NFL
+[INFO] Date: 01/01/2027
+[INFO] Time: 08:15
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: Big Bash League
-[INFO] Date: 31/12/2026
+[INFO] Date: 01/01/2027
 [INFO] Time: 15:15
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Scottish Premiership
-[INFO] Date: 31/12/2026
-[INFO] Time: 02:45
-[INFO] Streams Found: 4
-[DRM] PREMIER SPORTS FHD
-[DRM] BN ENG FHD
-[DRM] SportDigital Fussball
-[HLS] SD SERVER
+[INFO] Event: Big Bash League
+[INFO] Date: 01/01/2027
+[INFO] Time: 12:00
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[SUMMARY] Events=32
-[SUMMARY] Streams=140
+[SUMMARY] Events=17
+[SUMMARY] Streams=71
