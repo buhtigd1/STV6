@@ -87,8 +87,8 @@
 [HLS] SD SERVER
 
 [INFO] Event: D3 T20 Trophy
-[INFO] Date: 30/12/2026
-[INFO] Time: 19:00
+[INFO] Date: 31/12/2026
+[INFO] Time: 13:30
 [INFO] Streams Found: 4
 [HLS] T SPORTS HD
 [HLS] T SPORTS FHD
@@ -110,44 +110,94 @@
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 03:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 10
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] DZ SPORTS (ES)
+[DRM] FUBO SPORTS ALT
+[HLS] STAN SPORTS FHD
+[HLS] MyCO BD FHD
+[HLS] USA NETWORK HD
+[HLS] BN ARABIC HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT PL FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 03:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 10
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] DZ SPORTS (ES)
+[DRM] CAZE TV FHD
+[HLS] STAN SPORTS FHD
+[HLS] MyCO BD FHD
+[HLS] PEACOCK HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 11
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] DZ SPORTS (ES)
+[HLS] STAN SPORTS FHD
+[HLS] SKY MAIN EVENT HD
+[HLS] PEACOCK HD
+[HLS] MYCO BD FHD
+[HLS] BN ARABIC HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT PL FHD
+[DRM] DZ SPORTS (ES)
+[HLS] FUBO SPORTS HD
+[HLS] MyCO BD FHD
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 31/12/2026
 [INFO] Time: 02:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 10
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] DZ SPORTS (ES)
+[HLS] STAN SPORTS FHD
+[HLS] SKY FOOTBALL HD
+[HLS] PEACOCK HD
+[HLS] MYCO BD FHD
+[HLS] BN ARABIC HD
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 31/12/2026
@@ -200,8 +250,11 @@
 [INFO] Event: NHL
 [INFO] Date: 31/12/2026
 [INFO] Time: 04:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 31/12/2026
@@ -218,8 +271,11 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 31/12/2026
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] TSN SPORTS FHD
+[DRM] ESPN DEPORTES HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 31/12/2026
@@ -227,30 +283,20 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 30/12/2026
-[INFO] Time: 23:30
-[INFO] Streams Found: 4
-[DRM] TSN SPORTS FHD
-[DRM] ESPN SPORTS HD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: Twenty20 International Women
-[INFO] Date: 30/12/2026
-[INFO] Time: 23:00
-[INFO] Streams Found: 5
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] A SPORTS HD
-[HLS] HOTSTAR HIN (IND)
-[HLS] HOTSTAR ENG (IND)
-
 [INFO] Event: Big Bash League
 [INFO] Date: 31/12/2026
 [INFO] Time: 15:15
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=33
-[SUMMARY] Streams=89
+[INFO] Event: Scottish Premiership
+[INFO] Date: 31/12/2026
+[INFO] Time: 02:45
+[INFO] Streams Found: 4
+[DRM] PREMIER SPORTS FHD
+[DRM] BN ENG FHD
+[DRM] SportDigital Fussball
+[HLS] SD SERVER
+
+[SUMMARY] Events=32
+[SUMMARY] Streams=140
