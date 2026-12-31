@@ -219,16 +219,16 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:http-origin=http://www.fawanews.sc
 http://193.47.62.44/hls/55666.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",13:30 - D3 T20 Trophy | T SPORTS HD
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",14:45 - D3 T20 Trophy | T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",13:30 - D3 T20 Trophy | T SPORTS FHD
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",14:45 - D3 T20 Trophy | T SPORTS FHD
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",13:30 - D3 T20 Trophy | T SPORTS - AQ
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",14:45 - D3 T20 Trophy | T SPORTS - AQ
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",13:30 - D3 T20 Trophy | T SPORTS BDIX
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10",14:45 - D3 T20 Trophy | T SPORTS BDIX
 http://103.16.24.4:8083/19.m3u8
 
 #EXTINF:-1 group-title="04/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",06:30 - Trans-Tasman Trophy | WILLOW FHD
@@ -275,43 +275,51 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #KODIPROP:http-origin=http://www.fawanews.sc
 http://193.47.62.44/hls/55666.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | WILLOW FHD
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | DZ SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | WILLOW ALT
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | FOX DEPORTES
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
 #KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | SporTV BR FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | FOX SOCCER+ HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | EUROSPORT HD
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",15:15 - Big Bash League | TAPMAD FHD
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | TAPMAD - FHD
 #KODIPROP:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#KODIPROP:http-origin=https://tapmad.com
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8?
 
-#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | Link 1
-http://cricfy-tv.net/promo/cricfy-promo.m3u8
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",00:00 - Saudi Pro League | SD SERVER
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:http-referrer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+http://193.47.62.59/hls/J888A.m3u8
 
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",20:10 - Saudi Pro League | Link 1
-http://cricfy-tv.net/promo/cricfy-promo.m3u8
-
-#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",22:10 - Saudi Pro League | Link 1
-http://cricfy-tv.net/promo/cricfy-promo.m3u8
+#EXTINF:-1 group-title="31/12/2026" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",22:10 - Saudi Pro League | HD SERVER
+#KODIPROP:http-referrer=https://xlz.domainkqt.cc/
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?
 
 #EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",08:15 - NFL | Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
@@ -320,4 +328,184 @@ http://cricfy-tv.net/promo/cricfy-promo.m3u8
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
 
 #EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",12:00 - Big Bash League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",09:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",09:00 - NBA G League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",06:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",03:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | SPURS CAM. FHD
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__2EeJXQDsoBsNoYDjguXdSBck1uRT/rep/playout/default/hls-clear/playlist.m3u8?
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | HORNETS CAM. FHD
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__hzuF9K6ktzEF8jhpQNq6fxovsaF/rep/playout/default/hls-clear/playlist.m3u8?
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | SERVER 2 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63765/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | FHD QUALITY
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:http-referrer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",01:00 - NBA | SD SERVER
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:http-referrer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+http://193.47.62.55/hls/J888AAAA.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",03:00 - NBA G League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",08:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",03:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",08:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",02:00 - NBA G League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",03:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",01:00 - NBA G League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",04:00 - NBA | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",01:00 - NBA G League | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",06:00 - NHL | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/14285/image/dark",07:00 - NCAA Men | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",09:00 - NHL | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | TSN SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63762/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63757/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/14317/image/dark",06:30 - NCAA Women | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/14285/image/dark",10:00 - NCAA Men | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SKY SPORTS MIX
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SKY TOP EVENT
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63759/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",08:00 - NHL | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | PREMIER SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",02:00 - NHL | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63754/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",03:00 - NHL | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",03:45 - NCAA Division FBS | Link 1
+http://cricfy-tv.net/promo/cricfy-promo.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",00:00 - NCAA Division FBS | ESPN SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",00:00 - NCAA Division FBS | ESPN DEPORTES HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",00:00 - NCAA Division FBS | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63750/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",00:00 - NCAA Division FBS | SERVER 2 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63751/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",00:00 - NCAA Division FBS | SD SERVER
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:http-referrer=http://www.fawanews.sc/
+#KODIPROP:http-origin=http://www.fawanews.sc
+http://193.47.62.59/hls/J888.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",02:00 - NCAA Division FBS | SERVER 1 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63764/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",02:00 - NCAA Division FBS | SERVER 2 HD
+#KODIPROP:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63763/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="01/01/2027" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",07:30 - NCAA Division FBS | Link 1
 http://cricfy-tv.net/promo/cricfy-promo.m3u8
