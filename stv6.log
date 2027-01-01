@@ -107,23 +107,6 @@
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
 
-[INFO] Event: Saudi Pro League
-[INFO] Date: 01/01/2027
-[INFO] Time: 00:00
-[INFO] Streams Found: 6
-[DRM] DZ SPORTS FHD
-[DRM] FOX DEPORTES
-[DRM] SporTV BR FHD
-[DRM] FOX SOCCER+ HD
-[HLS] TAPMAD - FHD
-[HLS] SD SERVER
-
-[INFO] Event: Saudi Pro League
-[INFO] Date: 31/12/2026
-[INFO] Time: 22:10
-[INFO] Streams Found: 1
-[HLS] HD SERVER
-
 [INFO] Event: NFL
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:15
@@ -157,32 +140,11 @@
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 01:00
-[INFO] Streams Found: 6
-[HLS] SPURS CAM. FHD
-[HLS] HORNETS CAM. FHD
+[INFO] Streams Found: 3
 [HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
+[HLS] HD SERVER
 [HLS] SD SERVER
 
-[INFO] Event: NBA G League
-[INFO] Date: 01/01/2027
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:00
@@ -191,51 +153,28 @@
 
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA G League
-[INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA G League
-[INFO] Date: 01/01/2027
-[INFO] Time: 01:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 04:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NBA G League
-[INFO] Date: 01/01/2027
-[INFO] Time: 01:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
 [INFO] Time: 06:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] PREMIER SPORTS FHD
+[DRM] SKY SPORTS MIX
+[DRM] SKY TOP EVENT
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Men
 [INFO] Date: 01/01/2027
@@ -248,19 +187,6 @@
 [INFO] Time: 09:00
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 2
-[DRM] TSN SPORTS FHD
-[HLS] SERVER 1 HD
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 1
-[HLS] SERVER 1 HD
 
 [INFO] Event: NCAA Women
 [INFO] Date: 01/01/2027
@@ -276,40 +202,20 @@
 
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 3
-[DRM] SKY SPORTS MIX
-[DRM] SKY TOP EVENT
-[HLS] SERVER 1 HD
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
 [INFO] Time: 08:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 2
-[DRM] PREMIER SPORTS FHD
-[HLS] SERVER 1 HD
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
 [INFO] Time: 03:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 01/01/2027
 [INFO] Time: 03:45
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 01/01/2027
-[INFO] Time: 00:00
 [INFO] Streams Found: 5
 [DRM] ESPN SPORTS HD
 [DRM] ESPN DEPORTES HD
@@ -319,16 +225,9 @@
 
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 01/01/2027
-[INFO] Time: 02:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-
-[INFO] Event: NCAA Division FBS
-[INFO] Date: 01/01/2027
 [INFO] Time: 07:30
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=44
-[SUMMARY] Streams=112
+[SUMMARY] Events=28
+[SUMMARY] Streams=91
