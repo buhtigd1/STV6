@@ -88,7 +88,7 @@
 
 [INFO] Event: D3 T20 Trophy
 [INFO] Date: 01/01/2027
-[INFO] Time: 14:45
+[INFO] Time: 19:45
 [INFO] Streams Found: 4
 [HLS] T SPORTS HD
 [HLS] T SPORTS FHD
@@ -107,158 +107,144 @@
 [HLS] PTV SPORTS HD
 [HLS] SD SERVER
 
-[INFO] Event: NFL
+[INFO] Event: Championship
 [INFO] Date: 01/01/2027
-[INFO] Time: 08:15
-[INFO] Streams Found: 13
-[DRM] PRIME VIDEO FHD
-[DRM] PRIME VISION FHD
-[DRM] TNF EN ES
-[DRM] TSN SPORTS FHD
-[DRM] PRIME VIDEO ALT
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 02/01/2027
+[INFO] Time: 00:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Saudi Pro League
+[INFO] Date: 01/01/2027
+[INFO] Time: 21:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 19:30
+[INFO] Streams Found: 8
+[DRM] PARAMOUNT+ FHD
+[DRM] BN ENG FHD
+[DRM] SKY SPORTS EPL
 [DRM] SKY TOP EVENT
-[DRM] TSN 4 SPORTS FHD
-[HLS] Cricfy NFL HD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SERVER 3 HD
+[DRM] PARAMOUNT+ ALT
+[HLS] Paramount+ HD
 [HLS] HD SERVER
 [HLS] SD SERVER
 
-[INFO] Event: Big Bash League
+[INFO] Event: Saudi Pro League
 [INFO] Date: 01/01/2027
-[INFO] Time: 15:15
+[INFO] Time: 19:50
+[INFO] Streams Found: 1
+[HLS] SD SERVER
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: Big Bash League
+[INFO] Event: Championship
 [INFO] Date: 01/01/2027
-[INFO] Time: 12:00
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
+[INFO] Event: Championship
 [INFO] Date: 01/01/2027
-[INFO] Time: 09:00
-[INFO] Streams Found: 6
-[HLS] KNICKS CAM. FHD
-[HLS] SUNS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] FHD QUALITY
-[HLS] SD SERVER
-
-[INFO] Event: NBA G League
-[INFO] Date: 01/01/2027
-[INFO] Time: 09:00
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NBA
+[INFO] Event: Championship
 [INFO] Date: 01/01/2027
-[INFO] Time: 06:00
-[INFO] Streams Found: 3
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 08:00
-[INFO] Streams Found: 5
-[HLS] HEAT CAM. FHD
-[HLS] THUNDER CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 08:00
-[INFO] Streams Found: 5
-[HLS] LAKERS CAM. FHD
-[HLS] PELICANS CAM. FHD
-[HLS] SERVER 1 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NBA
-[INFO] Date: 01/01/2027
-[INFO] Time: 04:00
-[INFO] Streams Found: 4
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] HD SERVER
-[HLS] SD SERVER
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
-[INFO] Time: 06:00
-[INFO] Streams Found: 5
-[DRM] PREMIER SPORTS FHD
-[DRM] SKY SPORTS MIX
-[DRM] SKY TOP EVENT
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NCAA Men
-[INFO] Date: 01/01/2027
-[INFO] Time: 07:00
+[INFO] Time: 22:00
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
-[INFO] Time: 09:00
-[INFO] Streams Found: 4
-[DRM] PRIME VIDEO FHD
-[DRM] SKY SPORTS MIX
-[HLS] SERVER 1 HD
-[HLS] FHD QUALITY
-
-[INFO] Event: NCAA Women
-[INFO] Date: 01/01/2027
-[INFO] Time: 06:30
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NCAA Men
-[INFO] Date: 01/01/2027
-[INFO] Time: 10:00
-[INFO] Streams Found: 1
-[HLS] Link 1
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
-[INFO] Time: 08:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
-
-[INFO] Event: NHL
-[INFO] Date: 01/01/2027
+[INFO] Event: Premier League
+[INFO] Date: 02/01/2027
 [INFO] Time: 03:00
-[INFO] Streams Found: 2
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NCAA Division FBS
+[INFO] Event: Saudi Pro League
 [INFO] Date: 01/01/2027
-[INFO] Time: 03:45
-[INFO] Streams Found: 5
-[DRM] ESPN SPORTS HD
-[DRM] ESPN DEPORTES HD
-[HLS] SERVER 1 HD
-[HLS] SERVER 2 HD
-[HLS] SD SERVER
+[INFO] Time: 23:30
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[INFO] Event: NCAA Division FBS
+[INFO] Event: Championship
 [INFO] Date: 01/01/2027
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: Championship
+[INFO] Date: 01/01/2027
+[INFO] Time: 22:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
 [INFO] Time: 07:30
-[INFO] Streams Found: 3
-[DRM] ESPN SPORTS HD
-[HLS] SERVER 1 HD
-[HLS] SD SERVER
+[INFO] Streams Found: 1
+[HLS] Link 1
 
-[SUMMARY] Events=28
-[SUMMARY] Streams=122
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
+[INFO] Time: 08:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
+[INFO] Time: 08:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
+[INFO] Time: 09:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
+[INFO] Time: 07:30
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[INFO] Event: NBA
+[INFO] Date: 02/01/2027
+[INFO] Time: 05:00
+[INFO] Streams Found: 1
+[HLS] Link 1
+
+[SUMMARY] Events=32
+[SUMMARY] Streams=88
