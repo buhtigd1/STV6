@@ -110,8 +110,20 @@
 [INFO] Event: NFL
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 13
+[DRM] PRIME VIDEO FHD
+[DRM] PRIME VISION FHD
+[DRM] TNF EN ES
+[DRM] TSN SPORTS FHD
+[DRM] PRIME VIDEO ALT
+[DRM] SKY TOP EVENT
+[DRM] TSN 4 SPORTS FHD
+[HLS] Cricfy NFL HD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Big Bash League
 [INFO] Date: 01/01/2027
@@ -128,8 +140,13 @@
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[HLS] KNICKS CAM. FHD
+[HLS] SUNS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] FHD QUALITY
+[HLS] SD SERVER
 
 [INFO] Event: NBA G League
 [INFO] Date: 01/01/2027
@@ -148,14 +165,22 @@
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] HEAT CAM. FHD
+[HLS] THUNDER CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] LAKERS CAM. FHD
+[HLS] PELICANS CAM. FHD
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 01/01/2027
@@ -185,8 +210,11 @@
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
 [INFO] Time: 09:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[DRM] PRIME VIDEO FHD
+[DRM] SKY SPORTS MIX
+[HLS] SERVER 1 HD
+[HLS] FHD QUALITY
 
 [INFO] Event: NCAA Women
 [INFO] Date: 01/01/2027
@@ -203,8 +231,9 @@
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 2
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [INFO] Event: NHL
 [INFO] Date: 01/01/2027
@@ -226,8 +255,10 @@
 [INFO] Event: NCAA Division FBS
 [INFO] Date: 01/01/2027
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[DRM] ESPN SPORTS HD
+[HLS] SERVER 1 HD
+[HLS] SD SERVER
 
 [SUMMARY] Events=28
-[SUMMARY] Streams=91
+[SUMMARY] Streams=122
