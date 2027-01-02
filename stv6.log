@@ -107,32 +107,67 @@
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[DRM] CAZE TV FHD
+[HLS] STAN SPORTS FHD
+[HLS] Peacock TV HD
+[HLS] BN Arabic HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 19:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 11
+[DRM] FUBO SPORTS FHD
+[DRM] TNT FHD
+[DRM] FUBO SPORTS ALT
+[DRM] SKY SPORT PL FHD
+[HLS] STAN SPORTS FHD
+[HLS] SKY SPORTS EPL
+[HLS] USA TV HD
+[HLS] BN ARABIC HD
+[DRM] STAN SPORTS (AUS)
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Serie A
 [INFO] Date: 02/01/2027
 [INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] DZ SPORTS (EN/IT)
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK TV (ES)
+[DRM] DZ IT FHD
+[HLS] SD SERVER
+[HLS] PARAMOUNT+ HD
+[HLS] HD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga
 [INFO] Date: 03/01/2027
@@ -143,8 +178,15 @@
 [INFO] Event: Serie A
 [INFO] Date: 02/01/2027
 [INFO] Time: 18:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 8
+[DRM] PARAMOUNT+ FHD
+[DRM] FUBO SPORTS FHD
+[DRM] DZ IT FHD
+[DRM] BN ENG FHD
+[DRM] SPORT 1 CZ FHD
+[DRM] CBS SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga 2
 [INFO] Date: 03/01/2027
@@ -156,13 +198,19 @@
 [INFO] Date: 02/01/2027
 [INFO] Time: 20:00
 [INFO] Streams Found: 1
-[HLS] Link 1
+[DRM] Laliga Hypermotion ES
 
 [INFO] Event: LaLiga
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:15
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] DZ SPORTS FHD
+[DRM] BN ENG FHD
+[DRM] D SPORTS FHD
+[DRM] BN LaLiga FHD
+[DRM] ESPN DEPORTES HD
+[HLS] Cricfy TV+ HD
+[HLS] SD SERVER
 
 [INFO] Event: LaLiga
 [INFO] Date: 03/01/2027
@@ -173,14 +221,30 @@
 [INFO] Event: Serie A
 [INFO] Date: 02/01/2027
 [INFO] Time: 21:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 12
+[DRM] DZ SPORTS (EN/IT)
+[DRM] PARAMOUNT+ (EN/IT)
+[DRM] FUBO SPORTS FHD
+[DRM] PEACOCK TV (ES)
+[DRM] DZ IT FHD
+[DRM] BN ENG FHD
+[DRM] CBS NETWORK
+[DRM] SPORT 1 CZ FHD
+[HLS] Cricfy TV+ HD
+[HLS] PARAMOUNT+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 6
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORT MIX
+[HLS] STAN SPORTS FHD
+[HLS] USA NETWORK HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Ligue 1
 [INFO] Date: 03/01/2027
@@ -203,8 +267,14 @@
 [INFO] Event: Premier League
 [INFO] Date: 02/01/2027
 [INFO] Time: 22:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 7
+[DRM] PEACOCK TV FHD
+[DRM] FUBO SPORTS FHD
+[DRM] SKY SPORTS (DE/EN)
+[HLS] STAN SPORTS FHD
+[HLS] Cricfy TV+ HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Serie A
 [INFO] Date: 03/01/2027
@@ -233,8 +303,16 @@
 [INFO] Event: LaLiga
 [INFO] Date: 02/01/2027
 [INFO] Time: 20:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 9
+[DRM] DZ (Multi-Audio)
+[DRM] BN ENG FHD
+[DRM] D SPORTS FHD
+[DRM] CAZE TV FHD
+[DRM] BN LaLiga FHD
+[DRM] ESPN DEPORTES HD
+[HLS] ESPN DEPORTES ALT
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: Premier League
 [INFO] Date: 03/01/2027
@@ -247,18 +325,6 @@
 [INFO] Time: 03:30
 [INFO] Streams Found: 1
 [HLS] Link 1
-
-[INFO] Event: Big Bash League
-[INFO] Date: 02/01/2027
-[INFO] Time: 15:15
-[INFO] Streams Found: 7
-[DRM] WILLOW FHD
-[DRM] WILLOW ALT
-[HLS] SKY CRICKET FHD
-[HLS] TEN SPORTS HD
-[HLS] PTV SPORTS HD
-[HLS] EUROSPORT HD
-[HLS] TAPMAD FHD
 
 [INFO] Event: Big Bash League
 [INFO] Date: 03/01/2027
@@ -284,5 +350,5 @@
 [INFO] Streams Found: 1
 [HLS] Link 1
 
-[SUMMARY] Events=39
-[SUMMARY] Streams=91
+[SUMMARY] Events=38
+[SUMMARY] Streams=162
