@@ -257,20 +257,27 @@
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
 [INFO] Time: 08:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 3
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
 [INFO] Time: 08:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 4
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
@@ -281,14 +288,22 @@
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
 [INFO] Time: 07:30
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[DRM] TSN SPORTS FHD
+[DRM] TSN 5 SPORTS FHD
+[HLS] SERVER 1 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [INFO] Event: NBA
 [INFO] Date: 02/01/2027
 [INFO] Time: 05:00
-[INFO] Streams Found: 1
-[HLS] Link 1
+[INFO] Streams Found: 5
+[HLS] SERVER 1 HD
+[HLS] SERVER 2 HD
+[HLS] SERVER 3 HD
+[HLS] HD SERVER
+[HLS] SD SERVER
 
 [SUMMARY] Events=32
-[SUMMARY] Streams=132
+[SUMMARY] Streams=147
